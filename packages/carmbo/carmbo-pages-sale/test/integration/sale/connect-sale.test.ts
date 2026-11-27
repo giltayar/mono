@@ -1,4 +1,5 @@
 import {test, expect} from '@playwright/test'
+import {mock} from 'node:test'
 import {createNewSalePageModel} from '../../page-model/sales/new-sale-page.model.ts'
 import {createUpdateSalePageModel} from '../../page-model/sales/update-sale-page.model.ts'
 import {setup} from '../common/setup.ts'
@@ -26,10 +27,30 @@ const {
   skoolIntegration,
 } = setup(import.meta.url)
 
+test.afterEach(() => mock.restoreAll())
+
 for (const provider of mailingListProviders) {
-  test(`create sale then connect it (${provider})`, async ({page}) => {
+  test(`create sale then connect it without re-enrolling in academy courses (${provider})`, async ({
+    page,
+  }) => {
     const lists = mailingListFixtures[provider]
     const mailingList = mailingListTestkit(provider, {smooveIntegration, ravmesserIntegration})
+    const academyStudent = {
+      email: 'john.doe@example.com',
+      name: 'John Doe',
+      phone: '1234567890',
+    }
+    for (const accountSubdomain of ['carmel', 'inspiredlivingdaily']) {
+      await academyIntegration().removeContactFromAccount(academyStudent.email, {accountSubdomain})
+    }
+    await academyIntegration().addStudentToCourses(academyStudent, [1], {
+      accountSubdomain: 'carmel',
+    })
+    await academyIntegration().addStudentToCourses(academyStudent, [100], {
+      accountSubdomain: 'inspiredlivingdaily',
+    })
+    const addStudentToCourses = mock.method(academyIntegration(), 'addStudentToCourses')
+
     // Setup: Create a student, sales event, and products
     const studentNumber = await createStudent(
       {
@@ -232,6 +253,17 @@ for (const provider of mailingListProviders) {
         accountSubdomain: 'carmel',
       }),
     ).toBe(false)
+
+    expect(addStudentToCourses.mock.calls.map((call) => call.arguments)).toEqual([
+      [academyStudent, [33], {accountSubdomain: 'carmel'}],
+    ])
+    expect(
+      academyIntegration()._test_getContact(academyStudent.email, 'carmel')?.enrolledInCourses,
+    ).toEqual([1, 33])
+    expect(
+      academyIntegration()._test_getContact(academyStudent.email, 'inspiredlivingdaily')
+        ?.enrolledInCourses,
+    ).toEqual([100])
 
     expect(await mailingList.emailsOfList(lists.main.id)).toEqual(['john.doe@example.com'])
     expect(await mailingList.emailsOfList(lists.secondMain.id)).toEqual(['john.doe@example.com'])

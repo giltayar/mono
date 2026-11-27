@@ -2,6 +2,9 @@
 
 Product, sales-event, sale, and supporting external-provider pages for Carmbo applications.
 
+Connecting a sale enrolls the student only in academy courses they have not already joined, avoiding
+duplicate enrollment emails.
+
 ## Local start
 
 Start the package's PostgreSQL service and local Fastify host:

@@ -872,7 +872,22 @@ export async function connectStudentWithAcademyCourses(
   for (const [accountSubdomain, courseIds] of coursesBySubdomain) {
     try {
       await retry(
-        () => academyIntegration.addStudentToCourses(student, courseIds, {accountSubdomain}),
+        async () => {
+          const enrolled = await Promise.all(
+            courseIds.map((courseId) =>
+              academyIntegration.isStudentEnrolledInCourse(student.email, courseId, {
+                accountSubdomain,
+              }),
+            ),
+          )
+          const coursesToAdd = courseIds.filter((_, index) => !enrolled[index])
+
+          if (coursesToAdd.length > 0) {
+            await academyIntegration.addStudentToCourses(student, coursesToAdd, {
+              accountSubdomain,
+            })
+          }
+        },
         {
           retries: 5,
           minTimeout: 1000,
