@@ -126,7 +126,7 @@ await prepareDatabase(sql)
 
 await initializeAppI18next(process.env.LANGUAGE)
 
-await app.listen({port: 3000, host: 'localhost'})
+await app.listen({port: 3000, host: process.env.HOST || 'localhost'})
 
 await createTestData()
 
