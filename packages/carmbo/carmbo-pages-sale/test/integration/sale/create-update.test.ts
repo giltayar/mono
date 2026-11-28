@@ -3,8 +3,10 @@ import {createSaleListPageModel} from '../../page-model/sales/sale-list-page.mod
 import {createNewSalePageModel} from '../../page-model/sales/new-sale-page.model.ts'
 import {createUpdateSalePageModel} from '../../page-model/sales/update-sale-page.model.ts'
 import {setup} from '../common/setup.ts'
-import {createProduct} from '../../../src/domain/product/model.ts'
-import {createSalesEvent} from '../../../src/domain/sales-event/model/model.ts'
+import {createProduct, NewProductSchema} from '@giltayar/carmbo-pages-sale/products'
+import {createSalesEvent, NewSalesEventSchema} from '@giltayar/carmbo-pages-sale/sales-events'
+import {createSale, NewSaleSchema} from '@giltayar/carmbo-pages-sale/sales'
+import {listSales, querySaleByNumber} from '../../../src/domain/sale/model/model.ts'
 import {createStudent} from '@giltayar/carmbo-pages-student/students'
 import {createUpdateStudentPageModel} from '@giltayar/carmbo-pages-student/testkit/page-model/update-student-page.model'
 import {createUpdateSalesEventPageModel} from '../../page-model/sales-events/update-sales-event-page.model.ts'
@@ -13,6 +15,75 @@ import {createUpdateProductPageModel} from '../../page-model/products/update-pro
 const {url, sql, TEST_hooks, smooveIntegration, ravmesserIntegration} = setup(import.meta.url)
 
 test.use({viewport: {width: 1024, height: 1024}})
+
+test('public models create a searchable manual sale without optional providers', async () => {
+  const now = new Date('2026-11-01T12:00:00Z')
+  const reason = 'demo model consumer'
+  const studentNumber = await createStudent(
+    {
+      names: [{firstName: 'נועה', lastName: 'לוי'}],
+      emails: ['noa.levi@example.com'],
+    },
+    reason,
+    undefined,
+    undefined,
+    now,
+    sql(),
+  )
+  const productNumber = await createProduct(
+    NewProductSchema.parse({name: 'להתחיל מחדש', productType: 'recorded'}),
+    reason,
+    now,
+    sql(),
+  )
+  const salesEventNumber = await createSalesEvent(
+    NewSalesEventSchema.parse({
+      name: 'פותחים שנה חדשה',
+      fromDate: '2026-11-01',
+      toDate: '2026-11-30',
+      productsForSale: [`${productNumber}`],
+    }),
+    reason,
+    now,
+    sql(),
+  )
+  const saleNumber = await createSale(
+    NewSaleSchema.parse({
+      studentNumber: `${studentNumber}`,
+      salesEventNumber: `${salesEventNumber}`,
+      products: [{productNumber, quantity: 2, unitPrice: 149.5}],
+      finalSaleRevenue: 299,
+    }),
+    reason,
+    now,
+    sql(),
+  )
+
+  const result = await querySaleByNumber(saleNumber, sql())
+  expect(Number(result?.sale.saleNumber)).toBe(saleNumber)
+  expect(result?.sale).toMatchObject({
+    studentNumber,
+    salesEventNumber,
+    timestamp: now,
+    studentName: 'נועה לוי',
+    salesEventName: 'פותחים שנה חדשה',
+    finalSaleRevenue: 299,
+    isActive: false,
+    isConnected: false,
+    isStandingOrder: false,
+    products: [{productNumber, productName: 'להתחיל מחדש', quantity: 2, unitPrice: 149.5}],
+  })
+  expect(result?.history).toMatchObject([{operation: 'create', timestamp: now}])
+  const matchingSales = await listSales(sql(), {
+    withArchived: false,
+    onlyStandingOrders: false,
+    onlyCancellations: false,
+    query: 'נועה',
+    limit: 10,
+    page: 0,
+  })
+  expect(matchingSales.map((sale) => sale.saleNumber)).toContain(saleNumber)
+})
 
 test('create sale then update it', async ({page}) => {
   // Setup: Create a student, sales event, and products

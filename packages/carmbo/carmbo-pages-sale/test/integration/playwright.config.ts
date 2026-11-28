@@ -7,7 +7,7 @@ export default defineConfig({
   expect: {timeout: 5000},
   timeout: process.env.CI ? 10000 : 7000,
   retries: process.env.CI ? 3 : 0,
-  workers: process.env.CI ? 2 : undefined,
+  // workers: process.env.CI ? 2 : undefined,
   use: {
     screenshot: 'only-on-failure',
   },

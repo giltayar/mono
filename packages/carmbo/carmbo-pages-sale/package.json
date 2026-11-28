@@ -1,12 +1,24 @@
 {
   "name": "@giltayar/carmbo-pages-sale",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "Product, sales event, sale, and external-provider pages for Carmbo applications",
   "type": "module",
   "exports": {
     "./routes": {
       "types": "./dist/src/routes.d.ts",
       "import": "./dist/src/routes.js"
+    },
+    "./products": {
+      "types": "./dist/src/products.d.ts",
+      "import": "./dist/src/products.js"
+    },
+    "./sales-events": {
+      "types": "./dist/src/sales-events.d.ts",
+      "import": "./dist/src/sales-events.js"
+    },
+    "./sales": {
+      "types": "./dist/src/sales.d.ts",
+      "import": "./dist/src/sales.js"
     },
     "./testkit/page-model/*": {
       "types": "./dist/testkit/page-model/*.d.ts",

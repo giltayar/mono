@@ -3,7 +3,7 @@ import {setup} from '../common/setup.ts'
 import {createSalesEventListPageModel} from '../../page-model/sales-events/sales-event-list-page.model.ts'
 import {createNewSalesEventPageModel} from '../../page-model/sales-events/new-sales-event-page.model.ts'
 import {createUpdateSalesEventPageModel} from '../../page-model/sales-events/update-sales-event-page.model.ts'
-import {createProduct} from '../../../src/domain/product/model.ts'
+import {createProduct} from '@giltayar/carmbo-pages-sale/products'
 import {waitForAllJobsToBeDone} from '../common/wait-for-all-jobs-to-be-done.ts'
 
 const {url, sql, TEST_hooks} = setup(import.meta.url)
