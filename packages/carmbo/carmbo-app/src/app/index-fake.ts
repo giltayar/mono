@@ -18,7 +18,7 @@ const fakeCardcomIntegrationService = createFakeCardcomIntegrationService({accou
 
 const {app, sql} = await makeApp({
   db: {
-    connectionString: undefined,
+    connectionString: process.env.DB_CONNECTION_STRING,
     database: 'carmbo',
     host: 'localhost',
     port: process.env.DB_PORT ? parseInt(process.env.DB_PORT) : 5432,

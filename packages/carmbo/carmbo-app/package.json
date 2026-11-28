@@ -1,6 +1,6 @@
 {
   "name": "@giltayar/carmbo-app",
-  "version": "11.3.1",
+  "version": "11.3.2",
   "description": "",
   "type": "module",
   "exports": {
@@ -92,7 +92,7 @@
     "@giltayar/functional-commons": "^2.2.1",
     "@giltayar/http-commons": "^3.3.0",
     "@giltayar/url-commons": "^2.2.0",
-    "@sentry/node": "^11.18.0",
+    "@sentry/node": "^11.19.0",
     "@types/yargs": "^17.0.35",
     "bootstrap": "^5.3.9",
     "chance": "^1.1.13",
@@ -114,7 +114,7 @@
     "@giltayar/docker-compose-testkit": "^2.1.0",
     "@giltayar/playwright-commons": "^1.0.0",
     "@playwright/test": "^1.65.1",
-    "@railway/cli": "^5.75.0",
+    "@railway/cli": "^5.76.0",
     "@types/chance": "^1.1.8",
     "@types/node": "^26.6.11",
     "@types/qs": "^6.15.1",
