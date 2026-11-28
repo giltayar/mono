@@ -1,6 +1,6 @@
 {
   "name": "@giltayar/carmbo-app",
-  "version": "11.3.3",
+  "version": "11.3.4",
   "description": "",
   "type": "module",
   "exports": {
@@ -33,6 +33,7 @@
     "access": "public"
   },
   "scripts": {
+    "seed:demo": "node src/cli/seed-demo.ts",
     "start": "concurrently 'pnpm:start:local:*'",
     "start:liraz": "ACADEMY_CARMEL_ACCOUNT_API_KEY= SMOOVE_API_KEY= pnpm start",
     "start:stage": "DB_CONNECTION_STRING=$CARMBO_POSTGRES_STAGING_CONNECTION_STRING NODE_ENV=production node $INSPECT_APP --watch ./src/app/index.ts | pino-pretty",
@@ -81,7 +82,7 @@
     "@giltayar/carmbo-pages-community": "^2.0.0",
     "@giltayar/carmbo-pages-email": "^1.1.1",
     "@giltayar/carmbo-pages-job": "^1.0.5",
-    "@giltayar/carmbo-pages-sale": "^1.0.8",
+    "@giltayar/carmbo-pages-sale": "^1.0.9",
     "@giltayar/carmbo-pages-student": "^1.1.1",
     "@giltayar/carmel-tools-academy-integration": "^6.0.0",
     "@giltayar/carmel-tools-cardcom-integration": "^9.1.0",

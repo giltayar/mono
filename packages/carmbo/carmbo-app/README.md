@@ -1,5 +1,57 @@
 # carmbo-app
 
+## Seeding the demo database
+
+The local CLI adds **2,000 students, 100 products, 30 sales events, and 1,000 sales** by default.
+Names, course/campaign titles, notes, and delivery addresses are synthetic Hebrew data. Emails use
+ASCII local parts on the reserved `example.com` domain; Israeli-format phone numbers are synthetic
+but are not reserved or guaranteed to be non-routable.
+
+Obtain the **separate demo database** connection URL privately and set `DEMO_DB_CONNECTION_STRING`
+in your local shell. Do not use the real production URL or commit credentials. The website URL
+is not a database connection URL.
+
+```bash
+# With DEMO_DB_CONNECTION_STRING already set:
+pnpm seed:demo
+
+# Copy the exact host:port/database target printed by the preview:
+pnpm seed:demo --execute --confirm-target 'demo-db-host:5432/demo_database'
+
+# Optional count overrides, useful for smaller runs:
+pnpm seed:demo --students 20 --products 5 --sales-events 2 --sales 10
+```
+
+Preview is the default and makes **no database connection or writes**. Execution requires both
+`--execute` and matching `--confirm-target`. The confirmation checks your intent, not whether a
+host really belongs to the demo. You can also supply `--database-url`, but the dedicated environment
+variable avoids exposing credentials in shell arguments. Ordinary app database variables and
+environment files are never loaded. URLs must specify a host, user, and database. The original
+connection URL is passed directly to postgres.js, which handles its connection parameters.
+URL inspection is only for target confirmation; the connected database name is checked before
+writes. The CLI does not strip parameters or implement unsupported driver features. In particular,
+postgres.js 3.4.7 does not implement channel binding and forwards `channel_binding` as a server
+startup parameter, which the server may reject.
+
+The database must already have the app's schema. The CLI does not run migrations, reset tables,
+start a server, or initialize jobs. It calls the published student/product/event/sale models,
+preserving their history, search indexes, and relationships, and verifies persisted batch IDs,
+event products, sale references, dates, prices, and manual status before reporting success.
+
+Sales are manual one-time purchases, initially inactive and disconnected. Products have no
+external-provider links; optional student mailing-list providers are omitted. No real or fake
+provider services are needed, and no messages, enrollments, payments, invoices, or Google Sheets
+requests are made. This avoids storing process-local fake contact IDs that the running demo
+cannot resolve.
+
+Each invocation adds a fresh batch, preserving existing records. Emails and normalized phone
+numbers are unique against the new batch; phone generation also excludes existing database phones.
+History reasons contain `demo-seed:<batch UUID>` for attribution. Calls run sequentially with a
+transaction per record, **not** a transaction for the whole batch. On failure the CLI exits nonzero
+and reports how many records were already committed. Those records remain; rerunning adds another
+batch rather than resuming. Progress and a final verified-count summary are printed without the
+connection credentials.
+
 ## Shared code and database migrations
 
 The app depends on the published `@giltayar/carmbo-common` package for shared helpers, layout,
