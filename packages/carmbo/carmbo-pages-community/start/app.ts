@@ -66,7 +66,7 @@ export async function createApp(
     nowService,
     registrationEmail: {queueEmail, from, language},
   })
-  app.register(emailRoutes, {prefix: '/emails', sql: database})
+  app.register(emailRoutes, {prefix: '/emails', sql: database, nowService, emailService, from})
   app.register(webhookRoutes, {
     prefix: RESEND_WEBHOOK_ROUTE_PREFIX,
     sql: database,

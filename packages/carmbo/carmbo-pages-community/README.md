@@ -43,7 +43,7 @@ app.register(communityRoutes, {
   // `language` is the configured app language: 'en' or 'he'.
   registrationEmail: {queueEmail, from, language: 'en'},
 })
-app.register(emailRoutes, {prefix: '/emails', sql})
+app.register(emailRoutes, {prefix: '/emails', sql, nowService, emailService, from})
 // Outside the browser-authentication boundary: Resend calls it, authenticated by its signature.
 app.register(webhookRoutes, {
   prefix: '/api/emails/resend',
@@ -56,6 +56,8 @@ app.addHook('onClose', () => emailService.dispose())
 
 See the email package for the email service, webhook, email pages, the fake email service, and the
 email page models (`@giltayar/carmbo-pages-email/testkit/*`).
+The email routes also mount the template editor and require `nowService`, `emailService`, and
+`from` for template updates and preview emails.
 
 `registrationEmail` is required, including a non-empty `from`; missing sending configuration must not
 silently skip email creation. Adding a member renders the registration email, queues it with

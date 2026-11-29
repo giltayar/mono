@@ -23,6 +23,7 @@ import qs from 'qs'
 import {initializeJobExecutor, triggerJobsExecution} from '@giltayar/carmbo-pages-job/jobs/executor'
 import {TEST_resetJobHandlers} from '@giltayar/carmbo-pages-job/testkit'
 import {registerSendEmailJobHandler} from '@giltayar/carmbo-pages-email/jobs'
+import type {EmailService} from '@giltayar/carmbo-pages-email/service'
 import {
   createFakeEmailService,
   type FakeEmailService,
@@ -98,11 +99,14 @@ export function setup(
     app = fastify()
     TEST_resetJobHandlers()
     initializeJobExecutor(database, app.log)
+    const emailService: EmailService = {
+      sendEmail: (message, options) => fake.sendEmail(message, options),
+    }
     registrationEmail = {
       queueEmail: registerSendEmailJobHandler({
         sql: database,
         nowService,
-        emailService: {sendEmail: (message, options) => fake.sendEmail(message, options)},
+        emailService,
         resultHandlers: {'registration-email': handleRegistrationEmailResult},
       }),
       from: 'Community <sender@example.com>',
@@ -150,7 +154,13 @@ export function setup(
       nowService,
       registrationEmail,
     })
-    app.register(emailRoutes, {prefix: '/emails', sql: database})
+    app.register(emailRoutes, {
+      prefix: '/emails',
+      sql: database,
+      nowService,
+      emailService,
+      from: registrationEmail.from,
+    })
     app.register(webhookRoutes, {
       prefix: '/api/emails/resend',
       sql: database,
