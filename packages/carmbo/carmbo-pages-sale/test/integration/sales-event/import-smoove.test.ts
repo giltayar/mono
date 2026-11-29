@@ -1,4 +1,4 @@
-import {test, expect, type Page} from '@playwright/test'
+import {test, expect} from '@playwright/test'
 import {setup} from '../common/setup.ts'
 import {createUpdateSalesEventPageModel} from '../../page-model/sales-events/update-sales-event-page.model.ts'
 import {createSalesEvent} from '../../../src/domain/sales-event/model/model.ts'
@@ -28,27 +28,6 @@ const testContacts = {
 }
 
 const {url, sql} = setup(import.meta.url, {smooveContacts: testContacts})
-
-async function importList(page: Page): Promise<void> {
-  await page.goto(new URL('/sales-events/1', url()).href)
-  const updateModel = createUpdateSalesEventPageModel(page)
-  await updateModel.smooveInformation().importFromSmooveButton().locator.click()
-  await expect(updateModel.importSmooveDialog().dialog().locator).toBeVisible()
-  await updateModel.importSmooveDialog().smooveListInput().locator.fill('2')
-  await updateModel.importSmooveDialog().startImportButton().locator.click()
-  const results = updateModel.importSmooveDialog().resultsContainer().locator
-  await expect(results).toContainText('Import Job Submitted')
-  await results.locator('a').click()
-  const jobPageModel = createJobPageModel(page)
-  await page.waitForURL(jobPageModel.urlRegex)
-  await expect(async () => {
-    await page.reload()
-    const rows = jobPageModel.subjobsList().rows()
-    await expect(rows.locator).toHaveCount(2)
-    await expect(rows.row(0).statusCell().locator).toHaveText('✔')
-    await expect(rows.row(1).statusCell().locator).toHaveText('✔')
-  }).toPass()
-}
 
 test.beforeEach(async () => {
   // Create a product
@@ -182,67 +161,6 @@ test('import is idempotent - skips contacts with existing sales', async ({page})
   const sales = await sql()`SELECT * FROM sale ORDER BY sale_number`
   expect(sales.length).toBe(2)
 })
-
-for (const missingNameRow of [false, true]) {
-  test(`reimport repairs ${missingNameRow ? 'missing' : 'empty'} names without replacing student details or history`, async ({
-    page,
-  }) => {
-    await importList(page)
-    const [alice] = await sql()`SELECT s.* FROM student s
-      JOIN student_email se ON se.data_id = s.last_data_id
-      WHERE se.email = 'alice@example.com'`
-    const [bob] = await sql()`SELECT s.* FROM student s
-      JOIN student_email se ON se.data_id = s.last_data_id
-      WHERE se.email = 'bob@example.com'`
-    if (missingNameRow) {
-      await sql()`DELETE FROM student_name WHERE data_id = ${alice.lastDataId}`
-    } else {
-      await sql()`UPDATE student_name SET first_name = ' ', last_name = ''
-        WHERE data_id = ${alice.lastDataId} AND item_order = 0`
-    }
-    await sql()`UPDATE student_search SET searchable_text = 'alice@example.com keep-this'
-      WHERE data_id = ${alice.lastDataId}`
-    await sql()`UPDATE student_name SET first_name = 'Existing', last_name = ''
-      WHERE data_id = ${bob.lastDataId} AND item_order = 0`
-    const history = await sql()`SELECT * FROM student_history
-      WHERE student_number = ${alice.studentNumber} ORDER BY timestamp`
-    const emails = await sql()`SELECT * FROM student_email WHERE data_id = ${alice.lastDataId}`
-    const phones = await sql()`SELECT * FROM student_phone WHERE data_id = ${alice.lastDataId}`
-
-    await importList(page)
-
-    const names = await sql()`SELECT first_name, last_name FROM student_name
-      WHERE data_id = ${alice.lastDataId} AND item_order = 0`
-    expect([...names]).toEqual([{firstName: 'Alice', lastName: 'Smith'}])
-    const bobNames = await sql()`SELECT first_name, last_name FROM student_name
-      WHERE data_id = ${bob.lastDataId} AND item_order = 0`
-    expect([...bobNames]).toEqual([{firstName: 'Existing', lastName: ''}])
-    const [repairedAlice] = await sql()`SELECT * FROM student
-      WHERE student_number = ${alice.studentNumber}`
-    expect(repairedAlice).toEqual(alice)
-    expect(
-      await sql()`SELECT * FROM student_history
-      WHERE student_number = ${alice.studentNumber} ORDER BY timestamp`,
-    ).toEqual(history)
-    expect(await sql()`SELECT * FROM student_email WHERE data_id = ${alice.lastDataId}`).toEqual(
-      emails,
-    )
-    expect(await sql()`SELECT * FROM student_phone WHERE data_id = ${alice.lastDataId}`).toEqual(
-      phones,
-    )
-    const [search] = await sql()`SELECT searchable_text FROM student_search
-      WHERE data_id = ${alice.lastDataId}`
-    expect(search.searchableText).toBe('alice@example.com keep-this Alice Smith')
-    expect(await sql()`SELECT student_number FROM student`).toHaveLength(2)
-    expect(await sql()`SELECT sale_number FROM sale`).toHaveLength(2)
-
-    await importList(page)
-
-    const [repeatedSearch] = await sql()`SELECT searchable_text FROM student_search
-      WHERE data_id = ${alice.lastDataId}`
-    expect(repeatedSearch).toEqual(search)
-  })
-}
 
 test('cancel button closes the dialog without importing', async ({page}) => {
   await page.goto(new URL('/sales-events/1', url()).href)

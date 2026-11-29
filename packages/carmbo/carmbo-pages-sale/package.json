@@ -1,6 +1,6 @@
 {
   "name": "@giltayar/carmbo-pages-sale",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "Product, sales event, sale, and external-provider pages for Carmbo applications",
   "type": "module",
   "exports": {
