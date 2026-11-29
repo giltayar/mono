@@ -1,6 +1,6 @@
 {
   "name": "@giltayar/carmbo-pages-auth",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Firebase authentication pages and route protection for Carmbo applications",
   "type": "module",
   "exports": {
@@ -55,28 +55,28 @@
     "i18next": "^26.4.2"
   },
   "dependencies": {
-    "@giltayar/carmbo-commons": "^2.3.0",
+    "@giltayar/carmbo-commons": "^2.4.2",
     "@giltayar/functional-commons": "^2.2.1",
-    "firebase-admin": "^14.5.0",
+    "firebase-admin": "^14.5.1",
     "lru-cache": "^11.5.3"
   },
   "devDependencies": {
     "@fastify/cookie": "^11.1.5",
-    "@fastify/formbody": "^9.0.1",
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^26.6.6",
+    "@fastify/formbody": "^9.0.2",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "concurrently": "^10.0.6",
-    "eslint": "^10.14.0",
-    "eslint-plugin-n": "^18.5.0",
+    "concurrently": "^10.0.7",
+    "eslint": "^10.16.0",
+    "eslint-plugin-n": "^18.6.0",
     "eslint-plugin-prettier": "^5.5.7",
-    "fastify": "^5.12.7",
-    "globals": "^17.13.0",
+    "fastify": "^5.12.8",
+    "globals": "^17.14.0",
     "htmx.org": "^2.0.11",
-    "i18next": "^26.6.0",
-    "prettier": "^3.9.10",
+    "i18next": "^26.7.2",
+    "prettier": "^3.10.1",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.72.1"
+    "typescript-eslint": "^8.74.0"
   },
   "packageManager": "pnpm@12.16.1"
 }
