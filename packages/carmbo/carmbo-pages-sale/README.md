@@ -5,6 +5,11 @@ Product, sales-event, sale, and supporting external-provider pages for Carmbo ap
 Connecting a sale enrolls the student only in academy courses they have not already joined, avoiding
 duplicate enrollment emails.
 
+Reimporting a Smoove list repairs an existing sale's student when both primary names are empty
+(including a missing name row). Names are filled from the contact without creating another student
+or sale. This is an in-place data correction: other student details and history entries remain
+unchanged, and student search includes the repaired names. Existing nonempty names are not replaced.
+
 ## Public creation models
 
 Non-HTTP consumers, such as a demo-data CLI, can import the domain creation models:

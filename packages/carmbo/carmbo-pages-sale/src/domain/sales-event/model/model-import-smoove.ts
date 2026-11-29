@@ -5,6 +5,7 @@ import type {FastifyBaseLogger} from 'fastify'
 import type {Sql, TransactionSql} from 'postgres'
 import {
   normalizeEmail,
+  normalizeName,
   normalizePhoneNumber,
 } from '@giltayar/carmbo-commons/commons/normalize-input'
 import {
@@ -199,6 +200,8 @@ async function importSingleContact(
         'sale-already-exists-for-student',
       )
 
+      await repairEmptyStudentNamesFromSmooveContact(student, contact, txSql, logger)
+
       // Even if sale exists, ensure connection job is submitted
       const saleNumber = await getSaleNumberForStudent(
         student.studentNumber,
@@ -270,6 +273,34 @@ type StudentInfoFound = {
   phone: string | undefined
 }
 
+async function repairEmptyStudentNamesFromSmooveContact(
+  student: StudentInfoFound,
+  contact: {firstName: string; lastName: string},
+  sql: TransactionSql,
+  logger: FastifyBaseLogger,
+): Promise<void> {
+  const {firstName, lastName} = normalizeName(contact)
+  if (!student.firstName.trim() && !student.lastName.trim() && (firstName || lastName)) {
+    const repaired = await sql<{dataId: string}[]>`
+      INSERT INTO student_name (data_id, item_order, first_name, last_name)
+      SELECT last_data_id, 0, ${firstName}, ${lastName}
+      FROM student WHERE student_number = ${student.studentNumber}
+      ON CONFLICT (data_id, item_order) DO UPDATE
+      SET first_name = EXCLUDED.first_name, last_name = EXCLUDED.last_name
+      WHERE btrim(student_name.first_name) = '' AND btrim(student_name.last_name) = ''
+      RETURNING data_id
+    `
+    if (repaired.length > 0) {
+      await sql`
+        UPDATE student_search
+        SET searchable_text = concat_ws(' ', searchable_text, ${firstName}::text, ${lastName}::text)
+        WHERE data_id = ${repaired[0].dataId}
+      `
+      logger.info({studentId: student.studentNumber}, 'student-name-repaired-from-smoove-contact')
+    }
+  }
+}
+
 async function findStudent(
   email: string,
   phone: string | undefined,
@@ -279,12 +310,12 @@ async function findStudent(
     SELECT DISTINCT
       s.student_number,
       se.email,
-      sn.first_name,
-      sn.last_name,
+      COALESCE(sn.first_name, '') AS first_name,
+      COALESCE(sn.last_name, '') AS last_name,
       sp.phone
     FROM student s
     JOIN student_email se ON se.data_id = s.last_data_id AND se.item_order = 0
-    JOIN student_name sn ON sn.data_id = s.last_data_id AND sn.item_order = 0
+    LEFT JOIN student_name sn ON sn.data_id = s.last_data_id AND sn.item_order = 0
     LEFT JOIN student_phone sp ON sp.data_id = s.last_data_id AND sp.item_order = 0
     WHERE s.last_data_id IN (
       SELECT se2.data_id FROM student_email se2 WHERE se2.email = ${email}
