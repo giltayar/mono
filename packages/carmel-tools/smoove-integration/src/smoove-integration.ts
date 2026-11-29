@@ -93,7 +93,10 @@ async function fetchContactsOfList(
 
   async function fetchByPage(page: number): Promise<SmooveApiContact[]> {
     const url = new URL(`Lists/${listId}/Contacts`, s.context.apiUrl)
-    url.searchParams.append('fields', 'id,email,listAssociationTime,phone,cellPhone,dateOfBirth')
+    url.searchParams.append(
+      'fields',
+      'id,email,listAssociationTime,phone,cellPhone,dateOfBirth,firstName,lastName',
+    )
     url.searchParams.append('page', String(page))
     url.searchParams.append('itemsPerPage', String(100))
     url.searchParams.append('sort', '-id')
