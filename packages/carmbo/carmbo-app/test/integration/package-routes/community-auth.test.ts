@@ -1,4 +1,5 @@
 import {expect, test} from '@playwright/test'
+import emailPackageJson from '@giltayar/carmbo-pages-email/package.json' with {type: 'json'}
 import {generateKeyPairSync} from 'node:crypto'
 import {setup} from '../common/setup.ts'
 
@@ -46,8 +47,8 @@ test('community routes require login when Firebase authentication is enabled', a
     {method: 'GET', path: '/emails/templates/new'},
     {method: 'GET', path: '/emails/templates/1'},
     {method: 'GET', path: '/emails/templates/style.css'},
-    {method: 'GET', path: '/emails/templates/assets/1.1.1/editor.js'},
-    {method: 'GET', path: '/emails/templates/assets/1.1.1/editor.css'},
+    {method: 'GET', path: `/emails/templates/assets/${emailPackageJson.version}/editor.js`},
+    {method: 'GET', path: `/emails/templates/assets/${emailPackageJson.version}/editor.css`},
     {
       method: 'GET',
       path: '/emails/templates/1/by-history/00000000-0000-4000-8000-000000000000',
