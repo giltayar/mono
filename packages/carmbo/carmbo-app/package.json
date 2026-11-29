@@ -1,6 +1,6 @@
 {
   "name": "@giltayar/carmbo-app",
-  "version": "11.3.5",
+  "version": "11.3.6",
   "description": "",
   "type": "module",
   "exports": {
@@ -82,7 +82,7 @@
     "@giltayar/carmbo-pages-community": "^2.0.1",
     "@giltayar/carmbo-pages-email": "^1.1.2",
     "@giltayar/carmbo-pages-job": "^1.0.6",
-    "@giltayar/carmbo-pages-sale": "^1.0.10",
+    "@giltayar/carmbo-pages-sale": "^1.0.11",
     "@giltayar/carmbo-pages-student": "^1.1.2",
     "@giltayar/carmel-tools-academy-integration": "^6.0.0",
     "@giltayar/carmel-tools-cardcom-integration": "^9.1.0",
