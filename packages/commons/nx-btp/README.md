@@ -122,7 +122,10 @@ With `CI=1` and `FORCE_COLOR=1`, the executor runs, in order:
 
 1. Check whether the package changed since its last release (see
    [Change detection](#change-detection)). If the local version is published and nothing changed,
-   it stops here successfully, without building, testing, publishing, or committing.
+   check `pnpm outdated --compatible --format json` for newer direct dependencies within their
+   declared ranges (including development and optional dependencies). Only when neither files
+   nor dependencies changed does it stop successfully without building, testing, publishing,
+   or committing. Dependency inspection errors abort the workflow.
 2. Select the next package version.
 3. `pnpm update`: updates dependencies to their newest versions within their ranges (not
    `--latest`), then installs.
@@ -211,9 +214,13 @@ node ../../commons/nx-btp/src/next-package-version.ts
 
 `btp` releases changed dependencies before their dependents. When a dependent is released too,
 its `pnpm update` step moves it to the newest dependency versions within its ranges, including the
-ones just released, in its lockfile and in its `package.json` ranges' lower bounds. A dependent
-that is unchanged is not updated or released: its consumers already get the new dependency
-versions through its caret ranges.
+ones just released, in its lockfile and in its `package.json` ranges' lower bounds. New compatible
+dependency versions also trigger a release when the dependent's own files are unchanged. This
+keeps built artifacts, including the app's Docker image, up to date. Dependencies pinned to an
+exact version do not trigger a release for versions outside that pin.
+
+Dry runs inspect currently available dependency versions without updating package files. They do
+not simulate versions that other packages would publish during that same dry run.
 
 pnpm ignores versions younger than `minimumReleaseAge`, which would hide a dependency released
 moments earlier. Packages that set it must also set `minimumReleaseAgeExclude: ['@giltayar/*']`

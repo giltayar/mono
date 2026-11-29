@@ -9,6 +9,7 @@ import {
   fixture,
   initializeGit,
   projects,
+  realGit,
   setNoTests,
   type CommandCall,
 } from './fixtures.ts'
@@ -120,6 +121,73 @@ test('a dry run only inspects: no version bump, no pnpm, and no Git writes', asy
   )
   assert.equal(readFileSync(join(context.cwd, 'package.json'), 'utf8'), before)
 })
+
+for (const updates of [
+  {},
+  {dependency: {current: '1.0.0', latest: '1.0.0'}},
+  {dependency: {current: '1.0.0', latest: '1.0.1'}},
+]) {
+  test(`an unchanged package checks compatible dependency updates: ${JSON.stringify(updates)}`, async (t) => {
+    const context = fixture(t)
+    initializeGit(context.root)
+    const before = readFileSync(join(context.cwd, 'package.json'), 'utf8')
+    const messages: string[] = []
+    t.mock.method(console, 'log', (message: string) => messages.push(message))
+    const calls: CommandCall[] = []
+    await publishExecutor({dryRun: true}, context, (command, args, options) => {
+      calls.push({command, args, options})
+      if (command === 'npm') return '"1.0.0"'
+      if (command === 'pnpm') {
+        assert.deepEqual(args, ['outdated', '--compatible', '--format', 'json'])
+        assert.equal(options.captureOutput, true)
+        if (Object.keys(updates).length) {
+          throw Object.assign(new Error('Outdated dependencies'), {
+            status: 1,
+            stdout: JSON.stringify(updates),
+          })
+        }
+        return '{}'
+      }
+      return realGit(command, args, options)
+    })
+    const needsRelease = updates.dependency?.latest === '1.0.1'
+    assert.equal(
+      messages.some((message) => message.includes('would publish')),
+      needsRelease,
+    )
+    assert.equal(
+      messages.some((message) => message.includes('skipping')),
+      !needsRelease,
+    )
+    assert.equal(readFileSync(join(context.cwd, 'package.json'), 'utf8'), before)
+    assert.equal(calls.filter(({command}) => command === 'pnpm').length, 1)
+  })
+}
+
+for (const error of [
+  Object.assign(new Error('Network failure'), {status: 2, stdout: '{}'}),
+  Object.assign(new Error('Registry failure'), {
+    status: 1,
+    stdout: '{"error":{"code":"ERR_PNPM_FETCH_401"}}',
+  }),
+  Object.assign(new Error('Invalid output'), {status: 1, stdout: 'not JSON'}),
+]) {
+  test(`dependency inspection errors abort instead of skipping: ${error.message}`, async (t) => {
+    const context = fixture(t)
+    initializeGit(context.root)
+    await assert.rejects(
+      publishExecutor({message: 'fix'}, context, (command, args, options) => {
+        if (command === 'npm') return '"1.0.0"'
+        if (command === 'pnpm') throw error
+        return realGit(command, args, options)
+      }),
+    )
+    assert.equal(
+      JSON.parse(readFileSync(join(context.cwd, 'package.json'), 'utf8')).version,
+      '1.0.0',
+    )
+  })
+}
 
 test('rejects a non-Carmbo project before executing commands', async (t) => {
   const context = fixture(t)

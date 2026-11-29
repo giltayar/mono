@@ -4,15 +4,49 @@ import type {ExecutorContext} from 'nx/src/config/misc-interfaces'
 import {
   applyNextVersion,
   fetchPublishedVersions,
+  isObject,
   readManifest,
   selectVersion,
 } from './next-package-version.ts'
 import {changesSinceRelease, describeChanges, isUnchanged, releaseTag} from './package-changes.ts'
-import {runCommand, type CommandRunner} from './run-command.ts'
+import {runCommand, type CommandOptions, type CommandRunner} from './run-command.ts'
 
 export type PublishOptions = {message?: string; dryRun?: boolean}
 
 const coauthor = 'Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>'
+
+function compatibleDependencyUpdates(runner: CommandRunner, options: CommandOptions): string[] {
+  let output: string | null
+  try {
+    output = runner('pnpm', ['outdated', '--compatible', '--format', 'json'], {
+      ...options,
+      captureOutput: true,
+    })
+  } catch (error) {
+    // pnpm outdated exits with status 1 when it finds outdated dependencies.
+    if (!isObject(error) || error.status !== 1 || typeof error.stdout !== 'string') throw error
+    output = error.stdout
+  }
+  if (output === null) throw new Error('pnpm outdated returned no dependency output')
+  const updates: unknown = JSON.parse(output)
+  if (!isObject(updates)) {
+    throw new Error('pnpm outdated must return an object of dependency versions')
+  }
+  const descriptions: string[] = []
+  for (const [name, update] of Object.entries(updates)) {
+    if (
+      !isObject(update) ||
+      typeof update.latest !== 'string' ||
+      (update.current !== undefined && typeof update.current !== 'string')
+    ) {
+      throw new Error('pnpm outdated must return an object of dependency versions')
+    }
+    if (update.current !== update.latest) {
+      descriptions.push(`${name}: ${update.current ?? 'not installed'} -> ${update.latest}`)
+    }
+  }
+  return descriptions
+}
 
 export async function publishExecutor(
   options: PublishOptions,
@@ -70,8 +104,12 @@ export async function publishExecutor(
     const changes = changesSinceRelease({root, projectRoot, manifest}, runner, env)
     console.log(describeChanges(projectRoot, changes))
     if (isUnchanged(changes)) {
-      console.log(`${manifest.name}@${manifest.version} is already published; skipping`)
-      return {success: true}
+      const updates = compatibleDependencyUpdates(runner, commandOptions)
+      if (updates.length === 0) {
+        console.log(`${manifest.name}@${manifest.version} is already published; skipping`)
+        return {success: true}
+      }
+      console.log(`${manifest.name}: compatible dependency updates: ${updates.join(', ')}`)
     }
   }
   if (dryRun) {

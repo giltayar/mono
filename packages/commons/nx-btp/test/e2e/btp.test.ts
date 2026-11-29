@@ -314,7 +314,7 @@ describe('nx btp', {concurrency: true}, () => {
     )
   })
 
-  test('btp skips unchanged dependencies and releases only what changed', async (t) => {
+  test('btp releases an unchanged dependent when its dependency is released', async (t) => {
     const mono = await createMonorepo(t, [
       'carmbo-beta',
       {name: 'carmbo-alpha', dependsOn: ['carmbo-beta']},
@@ -330,10 +330,100 @@ describe('nx btp', {concurrency: true}, () => {
     assert.equal(result.code, 0, result.output)
     assert.match(result.output, /carmbo-alpha: unchanged since/)
     assert.deepEqual(await mono.publishedVersions('carmbo-beta'), ['1.0.0', '1.0.1'])
+    assert.deepEqual(await mono.publishedVersions('carmbo-alpha'), ['1.0.0', '1.0.1'])
+    assert.deepEqual(mono.remoteCommits(), ['ca: only beta', 'cb: only beta', 'initial'])
+    assert.match(mono.read('carmbo-alpha', 'package.json'), /"@fixture\/carmbo-beta": "\^1\.0\.1"/)
+  })
+
+  test('a previously released dependency triggers a read-only dry run and then a release', async (t) => {
+    const mono = await createMonorepo(t, [
+      'carmbo-beta',
+      {name: 'carmbo-alpha', dependsOn: ['carmbo-beta']},
+    ])
+    mono.write(
+      'carmbo-beta',
+      'src/index.js',
+      "export const greeting = 'hello'\nexport const hi = 1\n",
+    )
+    const dependencyRelease = await mono.nx('btp', 'carmbo-beta', '--msg', 'release beta')
+    assert.equal(dependencyRelease.code, 0, dependencyRelease.output)
+    const statusBefore = mono.git('status', '--porcelain')
+
+    const dryRun = await mono.nx('btp', 'carmbo-alpha', '--dry-run')
+
+    assert.equal(dryRun.code, 0, dryRun.output)
+    assert.match(dryRun.output, /Dry run: would publish @fixture\/carmbo-alpha@1\.0\.1/)
+    assert.equal(mono.git('status', '--porcelain'), statusBefore)
     assert.deepEqual(await mono.publishedVersions('carmbo-alpha'), ['1.0.0'])
-    assert.deepEqual(mono.remoteCommits(), ['cb: only beta', 'initial'])
-    // Unchanged packages are not updated: consumers of alpha get beta 1.0.1 through ^1.0.0 anyway.
-    assert.match(mono.read('carmbo-alpha', 'package.json'), /"@fixture\/carmbo-beta": "\^1\.0\.0"/)
+
+    const result = await mono.nx('btp', 'carmbo-alpha', '--msg', 'update dependencies')
+
+    assert.equal(result.code, 0, result.output)
+    assert.deepEqual(await mono.publishedVersions('carmbo-alpha'), ['1.0.0', '1.0.1'])
+    assert.match(mono.read('carmbo-alpha', 'package.json'), /"@fixture\/carmbo-beta": "\^1\.0\.1"/)
+    assert.match(mono.read('carmbo-alpha', 'pnpm-lock.yaml'), /'?@fixture\/carmbo-beta'?@1\.0\.1/)
+
+    const repeated = await mono.nx('btp', 'carmbo-alpha', '--msg', 'nothing new')
+
+    assert.equal(repeated.code, 0, repeated.output)
+    assert.match(repeated.output, /@fixture\/carmbo-alpha@1\.0\.1 is already published; skipping/)
+    assert.deepEqual(await mono.publishedVersions('carmbo-alpha'), ['1.0.0', '1.0.1'])
+  })
+
+  for (const dependencyType of ['devDependencies', 'optionalDependencies']) {
+    test(`updates to ${dependencyType} trigger a release without a dependency btp target`, async (t) => {
+      const mono = await createMonorepo(t, [
+        'carmbo-beta',
+        {name: 'carmbo-alpha', dependsOn: ['carmbo-beta']},
+      ])
+      const manifest = JSON.parse(mono.read('carmbo-alpha', 'package.json'))
+      manifest[dependencyType] = manifest.dependencies
+      delete manifest.dependencies
+      mono.write('carmbo-alpha', 'package.json', JSON.stringify(manifest, null, 2) + '\n')
+      mono.commitAll('configure dependency type')
+      mono.git('tag', 'carmbo-alpha@1.0.0')
+      mono.write(
+        'carmbo-beta',
+        'src/index.js',
+        "export const greeting = 'hello'\nexport const hi = 1\n",
+      )
+      const dependencyRelease = await mono.nx('btp', 'carmbo-beta', '--msg', 'release beta')
+      assert.equal(dependencyRelease.code, 0, dependencyRelease.output)
+      mono.write('carmbo-beta', 'project.json', '{"name":"carmbo-beta","targets":{}}\n')
+
+      const result = await mono.nx('btp', 'carmbo-alpha', '--msg', 'update dependencies')
+
+      assert.equal(result.code, 0, result.output)
+      assert.match(result.output, /compatible dependency updates: @fixture\/carmbo-beta/)
+      assert.deepEqual(await mono.publishedVersions('carmbo-alpha'), ['1.0.0', '1.0.1'])
+      const released = JSON.parse(await mono.publishedFile('carmbo-alpha', '1.0.1', 'package.json'))
+      assert.deepEqual(released[dependencyType], {'@fixture/carmbo-beta': '^1.0.1'})
+    })
+  }
+
+  test('a dependency release outside an exact pin does not release its dependent', async (t) => {
+    const mono = await createMonorepo(t, [
+      'carmbo-beta',
+      {name: 'carmbo-alpha', dependsOn: ['carmbo-beta']},
+    ])
+    const manifest = JSON.parse(mono.read('carmbo-alpha', 'package.json'))
+    manifest.dependencies['@fixture/carmbo-beta'] = '1.0.0'
+    mono.write('carmbo-alpha', 'package.json', JSON.stringify(manifest, null, 2) + '\n')
+    mono.commitAll('pin dependency')
+    mono.git('tag', 'carmbo-alpha@1.0.0')
+    mono.write(
+      'carmbo-beta',
+      'src/index.js',
+      "export const greeting = 'hello'\nexport const hi = 1\n",
+    )
+    const dependencyRelease = await mono.nx('btp', 'carmbo-beta', '--msg', 'release beta')
+    assert.equal(dependencyRelease.code, 0, dependencyRelease.output)
+
+    const result = await mono.nx('btp', 'carmbo-alpha', '--msg', 'nothing compatible')
+
+    assert.equal(result.code, 0, result.output)
+    assert.match(result.output, /@fixture\/carmbo-alpha@1\.0\.0 is already published; skipping/)
+    assert.deepEqual(await mono.publishedVersions('carmbo-alpha'), ['1.0.0'])
   })
 
   test('a dry run is forwarded to dependencies, so nothing is published', async (t) => {
