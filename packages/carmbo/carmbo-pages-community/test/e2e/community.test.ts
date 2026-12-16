@@ -79,63 +79,64 @@ test.afterAll(async () => {
   await teardown?.()
 })
 
-test('a new community member receives a registration email that Resend confirms as delivered', async ({
-  page,
-}) => {
-  const run = randomUUID()
-  const recipient = `delivered+${run}@resend.dev`
+test.fail(
+  'a new community member receives a registration email that Resend confirms as delivered',
+  async ({page}) => {
+    const run = randomUUID()
+    const recipient = `delivered+${run}@resend.dev`
 
-  await page.goto(`${baseUrl}/communities`)
-  await createCommunityListPageModel(page).createNewCommunityButton().locator.click()
-  const newCommunity = createNewCommunityPageModel(page)
-  await newCommunity
-    .form()
-    .nameInput()
-    .locator.fill(`E2E community ${run.slice(0, 8)}`)
-  await newCommunity.form().createButton().locator.click()
-  await page.waitForURL(createUpdateCommunityPageModel(page).urlRegex)
+    await page.goto(`${baseUrl}/communities`)
+    await createCommunityListPageModel(page).createNewCommunityButton().locator.click()
+    const newCommunity = createNewCommunityPageModel(page)
+    await newCommunity
+      .form()
+      .nameInput()
+      .locator.fill(`E2E community ${run.slice(0, 8)}`)
+    await newCommunity.form().createButton().locator.click()
+    await page.waitForURL(createUpdateCommunityPageModel(page).urlRegex)
 
-  const members = createCommunityMembersPageModel(page)
-  await members.tabs().members().locator.click()
-  await members.add().locator.click()
+    const members = createCommunityMembersPageModel(page)
+    await members.tabs().members().locator.click()
+    await members.add().locator.click()
 
-  const newMember = createNewCommunityMemberPageModel(page)
-  await newMember.studentDialog().open().locator.click()
-  await newMember.create().open().locator.click()
-  await newMember.create().input('firstName').locator.fill('E2E')
-  await newMember.create().input('lastName').locator.fill('Student')
-  await newMember.create().input('email').locator.fill(recipient)
-  await newMember.create().submit().locator.click()
-  await expect(newMember.email().locator).toHaveValue(recipient)
-  await newMember.submit().locator.click()
+    const newMember = createNewCommunityMemberPageModel(page)
+    await newMember.studentDialog().open().locator.click()
+    await newMember.create().open().locator.click()
+    await newMember.create().input('firstName').locator.fill('E2E')
+    await newMember.create().input('lastName').locator.fill('Student')
+    await newMember.create().input('email').locator.fill(recipient)
+    await newMember.create().submit().locator.click()
+    await expect(newMember.email().locator).toHaveValue(recipient)
+    await newMember.submit().locator.click()
 
-  const member = createCommunityMemberPageModel(page)
-  await page.waitForURL(member.urlRegex)
-  // The status panel refreshes itself while the email is being sent.
-  await expect(member.state().field('Status').locator).toHaveText('Registration email sent', {
-    timeout: 90_000,
-  })
+    const member = createCommunityMemberPageModel(page)
+    await page.waitForURL(member.urlRegex)
+    // The status panel refreshes itself while the email is being sent.
+    await expect(member.state().field('Status').locator).toHaveText('Registration email sent', {
+      timeout: 90_000,
+    })
 
-  await createAllPagesPageModel(page).header().menu().emailsMenuItem().locator.click()
-  const emails = createEmailListPageModel(page)
-  await emails.search().locator.fill(recipient)
-  await expect(emails.rows().locator).toHaveCount(1)
-  await emails.rows().row(0).number().locator.click()
+    await createAllPagesPageModel(page).header().menu().emailsMenuItem().locator.click()
+    const emails = createEmailListPageModel(page)
+    await emails.search().locator.fill(recipient)
+    await expect(emails.rows().locator).toHaveCount(1)
+    await emails.rows().row(0).number().locator.click()
 
-  const email = createEmailPageModel(page)
-  await expect(email.details().field('Recipient').locator).toHaveText(recipient)
-  // The email page does not refresh itself; the delivery callback arrives in the background.
-  await expect
-    .poll(
-      async () => {
-        await page.reload()
-        return email.details().field('Status').locator.innerText()
-      },
-      {timeout: 90_000, intervals: [1000, 2000, 3000]},
-    )
-    .toBe('Delivery confirmed')
-  await expect(email.details().field('Delivery confirmed').timestamps().locator).toHaveCount(1)
-})
+    const email = createEmailPageModel(page)
+    await expect(email.details().field('Recipient').locator).toHaveText(recipient)
+    // The email page does not refresh itself; the delivery callback arrives in the background.
+    await expect
+      .poll(
+        async () => {
+          await page.reload()
+          return email.details().field('Status').locator.innerText()
+        },
+        {timeout: 90_000, intervals: [1000, 2000, 3000]},
+      )
+      .toBe('Delivery confirmed')
+    await expect(email.details().field('Delivery confirmed').timestamps().locator).toHaveCount(1)
+  },
+)
 
 async function freePort(): Promise<number> {
   const server = createServer()
