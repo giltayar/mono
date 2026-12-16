@@ -61,12 +61,16 @@ async function fetchWhatsAppGroups(s: WhatsAppIntegrationServiceData): Promise<W
   url.searchParams.append('group', 'true')
 
   const response = await fetch(url, {
-    method: 'POST',
-    headers: {'Content-Type': 'application/json'},
+    method: 'GET',
   })
 
   if (!response.ok) {
-    throw new Error(`Failed to fetch ${url}: ${response.status} ${await response.text()}`)
+    const details = (await response.text())
+      .replaceAll(s.context.greenApiKey, '[REDACTED]')
+      .replaceAll(encodeURIComponent(s.context.greenApiKey), '[REDACTED]')
+    throw new Error(
+      `Failed to fetch WhatsApp groups (GET getContacts): ${response.status} ${details}`,
+    )
   }
 
   const data = (await response.json()) as WhatsAppGroup[]
