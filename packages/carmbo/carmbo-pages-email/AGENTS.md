@@ -34,4 +34,5 @@ plain `typescript` dependency, and do not reintroduce `tsgo` or `@typescript/nat
   the server, so keep it JSX-free (`htm/react`) and DOM-free.
 - `scripts/build-client.ts` swaps browser-unneeded modules for shims in
   `src/templates/client/shims/`. If a dependency update breaks a shim match, update the shim's
-  filter rather than removing the check.
+  filter rather than removing the check. Remove an obsolete shim only after verifying that the
+  dependency no longer imports its target; keep the match check for the remaining shims.

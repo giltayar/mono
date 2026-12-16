@@ -8,12 +8,6 @@ const shims: {name: string; filter: RegExp; importer: RegExp; shim: string}[] = 
     importer: /[/\\]@react-email[/\\]editor[/\\]/,
     shim: 'code-block-email.ts',
   },
-  {
-    name: 'hast-util-from-html',
-    filter: /^hast-util-from-html$/,
-    importer: /[/\\]@react-email[/\\]editor[/\\]/,
-    shim: 'hast-util-from-html.ts',
-  },
 ]
 
 const shimPlugin: Plugin = {

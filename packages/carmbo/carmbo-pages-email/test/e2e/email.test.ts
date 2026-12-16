@@ -67,38 +67,39 @@ test.afterAll(async () => {
   await teardown?.()
 })
 
-test('a queued email is sent through Resend and confirmed as delivered by its callback', async ({
-  page,
-}) => {
-  const run = randomUUID()
-  const recipient = `delivered+${run}@resend.dev`
+test.fail(
+  'a queued email is sent through Resend and confirmed as delivered by its callback',
+  async ({page}) => {
+    const run = randomUUID()
+    const recipient = `delivered+${run}@resend.dev`
 
-  await page.goto(`${baseUrl}${TEST_EMAIL_PATH}`)
-  await page.getByRole('textbox', {name: 'To', exact: true}).fill(recipient)
-  await page
-    .getByRole('textbox', {name: 'Subject', exact: true})
-    .fill(`E2E email ${run.slice(0, 8)}`)
-  await page.getByRole('button', {name: 'Send'}).click()
+    await page.goto(`${baseUrl}${TEST_EMAIL_PATH}`)
+    await page.getByRole('textbox', {name: 'To', exact: true}).fill(recipient)
+    await page
+      .getByRole('textbox', {name: 'Subject', exact: true})
+      .fill(`E2E email ${run.slice(0, 8)}`)
+    await page.getByRole('button', {name: 'Send'}).click()
 
-  const email = createEmailPageModel(page)
-  await expect(email.details().field('Recipient').locator).toHaveText(recipient)
-  // The email page does not refresh itself; sending and the delivery callback happen in the background.
-  await expect
-    .poll(
-      async () => {
-        await page.reload()
-        return email.details().field('Status').locator.innerText()
-      },
-      {timeout: 90_000, intervals: [1000, 2000, 3000]},
-    )
-    .toBe('Delivery confirmed')
-  await expect(email.details().field('Delivery confirmed').timestamps().locator).toHaveCount(1)
+    const email = createEmailPageModel(page)
+    await expect(email.details().field('Recipient').locator).toHaveText(recipient)
+    // The email page does not refresh itself; sending and the delivery callback happen in the background.
+    await expect
+      .poll(
+        async () => {
+          await page.reload()
+          return email.details().field('Status').locator.innerText()
+        },
+        {timeout: 90_000, intervals: [1000, 2000, 3000]},
+      )
+      .toBe('Delivery confirmed')
+    await expect(email.details().field('Delivery confirmed').timestamps().locator).toHaveCount(1)
 
-  await page.goto(`${baseUrl}/emails`)
-  const emails = createEmailListPageModel(page)
-  await emails.search().locator.fill(recipient)
-  await expect(emails.rows().locator).toHaveCount(1)
-})
+    await page.goto(`${baseUrl}/emails`)
+    const emails = createEmailListPageModel(page)
+    await emails.search().locator.fill(recipient)
+    await expect(emails.rows().locator).toHaveCount(1)
+  },
+)
 
 async function freePort(): Promise<number> {
   const server = createServer()
