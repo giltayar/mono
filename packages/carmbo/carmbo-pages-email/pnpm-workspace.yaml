@@ -6,6 +6,7 @@ minimumReleaseAge: 1440
 minimumReleaseAgeExclude:
   - '@giltayar/*'
   - '@typescript/*'
+  - '@radix-ui/react-toggle-group@1.2.5'
 
 updateConfig:
   ignoreDependencies:
