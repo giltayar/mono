@@ -1,6 +1,6 @@
 {
   "name": "@giltayar/carmbo-pages-community",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Community pages for Carmbo applications",
   "type": "module",
   "exports": {
@@ -76,10 +76,10 @@
     "zod": "^4.6.5"
   },
   "dependencies": {
-    "@giltayar/carmbo-commons": "^2.4.3",
-    "@giltayar/carmbo-pages-email": "^1.1.3",
-    "@giltayar/carmbo-pages-job": "^1.0.7",
-    "@giltayar/carmbo-pages-student": "^1.1.3"
+    "@giltayar/carmbo-commons": "^2.4.4",
+    "@giltayar/carmbo-pages-email": "^1.1.5",
+    "@giltayar/carmbo-pages-job": "^1.0.8",
+    "@giltayar/carmbo-pages-student": "^1.1.4"
   },
   "devDependencies": {
     "@fastify/formbody": "^9.0.2",
@@ -95,7 +95,7 @@
     "eslint": "^10.17.0",
     "eslint-plugin-n": "^18.6.0",
     "eslint-plugin-prettier": "^5.5.7",
-    "fastify": "^5.12.9",
+    "fastify": "^5.12.10",
     "fastify-type-provider-zod": "^7.0.0",
     "globals": "^17.15.0",
     "htmx.org": "^2.0.11",
