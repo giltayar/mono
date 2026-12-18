@@ -1,6 +1,6 @@
 {
   "name": "@giltayar/carmbo-pages-community",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "description": "Community pages for Carmbo applications",
   "type": "module",
   "exports": {
@@ -77,7 +77,7 @@
   },
   "dependencies": {
     "@giltayar/carmbo-commons": "^2.4.4",
-    "@giltayar/carmbo-pages-email": "^1.1.5",
+    "@giltayar/carmbo-pages-email": "^1.1.6",
     "@giltayar/carmbo-pages-job": "^1.0.8",
     "@giltayar/carmbo-pages-student": "^1.1.4"
   },

@@ -170,8 +170,8 @@ importers:
         specifier: ^2.4.4
         version: 2.4.4(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.10)(i18next@26.7.2(@typescript/typescript6@6.0.2))
       '@giltayar/carmbo-pages-email':
-        specifier: ^1.1.5
-        version: 1.1.5(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(happy-dom@21.0.4)(i18next@26.7.2(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)
+        specifier: ^1.1.6
+        version: 1.1.6(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(happy-dom@21.0.4)(i18next@26.7.2(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)
       '@giltayar/carmbo-pages-job':
         specifier: ^1.0.8
         version: 1.0.8(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@26.7.2(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
@@ -560,8 +560,8 @@ packages:
       fastify: ^5.12.5
       i18next: ^26.4.2
 
-  '@giltayar/carmbo-pages-email@1.1.5':
-    resolution: {integrity: sha512-bUx7J8d+rRveMrQMmmH5M04ujpsoaPaqYei+rtdLfnWwKJQkc9Zy/r7o3bQDeicp8HcUyQJsR0vzonKoJaV1uA==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-email/1.1.5/9aa3d352446e7aa1df172c03c6b2a15d7f9873af}
+  '@giltayar/carmbo-pages-email@1.1.6':
+    resolution: {integrity: sha512-rn/mu9KspT3M6/DjN7pVfyYuRxDsJ3pAvL6Ts9ZrHkHG934JOwnTnEmI+joR+u1bjN2U+Kt5DjNAdPDac+q3SQ==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-email/1.1.6/c5a0fed6668365cdba9e3167bb5db0252440c331}
     engines: {node: '>=26.9.0'}
     peerDependencies:
       '@playwright/test': ^1.63.0
@@ -1048,8 +1048,8 @@ packages:
       react-dom:
         optional: true
 
-  '@react-email/editor@1.8.16':
-    resolution: {integrity: sha512-2MLOeHjqA1OLBcbQKv/w7kZXjKHTFaSEV8ksbUr4/kOALF6ler2TCsqA5biGBvCNqPTuoDheh+YWpDrh9jeUvw==}
+  '@react-email/editor@1.8.17':
+    resolution: {integrity: sha512-5mWXnfeyGHeWjM6/nzN4MkuVYTXFAz7pLg6M3YJodpBbbjMqVVGZSm8nEuzmVEMQ9C3yGbrogk9ppVkQEnvWOA==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
@@ -2421,8 +2421,8 @@ packages:
     peerDependencies:
       react: ^19.3.1
 
-  react-email@6.11.20:
-    resolution: {integrity: sha512-gt9yTBAl8eiygodJc0l3yjiSr9fNQq+fISwX5rLcJH5CwDUoVC9kN8Ow3aTt25fUZEgmEmaA+qBikoW4FhY++Q==}
+  react-email@6.11.21:
+    resolution: {integrity: sha512-QtBVpSK8HG/vj5oOYpufHGHvO5MEFaarYKxzPWVnaATm/5EzhooeWknWkeW7neyDCdPINilfnNY2VEje+CJO7A==}
     engines: {node: '>=20.19.0'}
     hasBin: true
     peerDependencies:
@@ -3114,7 +3114,7 @@ snapshots:
       vhtml: 2.2.0
       zod: 4.6.7
 
-  '@giltayar/carmbo-pages-email@1.1.5(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(happy-dom@21.0.4)(i18next@26.7.2(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)':
+  '@giltayar/carmbo-pages-email@1.1.6(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(happy-dom@21.0.4)(i18next@26.7.2(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)':
     dependencies:
       '@giltayar/carmbo-commons': 2.4.4(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.10)(i18next@26.7.2(@typescript/typescript6@6.0.2))
       '@giltayar/carmbo-pages-job': 1.0.8(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@26.7.2(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
@@ -3123,7 +3123,7 @@ snapshots:
       '@radix-ui/react-icons': 1.3.2(react@19.3.1)
       '@radix-ui/react-popover': 1.4.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-toolbar': 1.2.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@react-email/editor': 1.8.16(@floating-ui/dom@1.8.0)(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(happy-dom@21.0.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+      '@react-email/editor': 1.8.17(@floating-ui/dom@1.8.0)(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(happy-dom@21.0.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@tiptap/core': 3.35.2(@tiptap/pm@3.35.2)
       '@tiptap/react': 3.35.2(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       fastify: 5.12.10
@@ -3609,7 +3609,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@react-email/editor@1.8.16(@floating-ui/dom@1.8.0)(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(happy-dom@21.0.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
+  '@react-email/editor@1.8.17(@floating-ui/dom@1.8.0)(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(happy-dom@21.0.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@floating-ui/react-dom': 2.1.9(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-popover': 1.4.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3643,7 +3643,7 @@ snapshots:
       prismjs: 1.30.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      react-email: 6.11.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+      react-email: 6.11.21(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
     transitivePeerDependencies:
       - '@floating-ui/dom'
       - '@tiptap/extension-list'
@@ -5047,7 +5047,7 @@ snapshots:
       react: 19.3.1
       scheduler: 0.28.0
 
-  react-email@6.11.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0):
+  react-email@6.11.21(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0):
     dependencies:
       '@babel/parser': 7.29.2
       '@babel/traverse': 7.29.0(supports-color@11.0.0)
