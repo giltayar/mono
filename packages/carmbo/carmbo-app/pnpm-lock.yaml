@@ -170,8 +170,8 @@ importers:
         specifier: ^9.4.2
         version: 9.4.2
       '@fastify/cookie':
-        specifier: ^11.1.5
-        version: 11.1.5
+        specifier: ^11.1.6
+        version: 11.1.6
       '@fastify/formbody':
         specifier: ^9.0.2
         version: 9.0.2
@@ -182,26 +182,26 @@ importers:
         specifier: ^10.1.12
         version: 10.1.12
       '@giltayar/carmbo-commons':
-        specifier: ^2.4.3
-        version: 2.4.3(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))
+        specifier: ^2.4.4
+        version: 2.4.4(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))
       '@giltayar/carmbo-pages-auth':
-        specifier: ^1.0.6
-        version: 1.0.6(@fastify/cookie@11.1.5)(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(supports-color@11.0.0)
-      '@giltayar/carmbo-pages-community':
-        specifier: ^2.0.2
-        version: 2.0.2(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(happy-dom@21.0.4)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)
-      '@giltayar/carmbo-pages-email':
-        specifier: ^1.1.3
-        version: 1.1.3(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(happy-dom@21.0.4)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)
-      '@giltayar/carmbo-pages-job':
         specifier: ^1.0.7
-        version: 1.0.7(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
+        version: 1.0.7(@fastify/cookie@11.1.6)(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(supports-color@11.0.0)
+      '@giltayar/carmbo-pages-community':
+        specifier: ^2.0.4
+        version: 2.0.4(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(happy-dom@21.0.4)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)
+      '@giltayar/carmbo-pages-email':
+        specifier: ^1.1.6
+        version: 1.1.6(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(happy-dom@21.0.4)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)
+      '@giltayar/carmbo-pages-job':
+        specifier: ^1.0.8
+        version: 1.0.8(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
       '@giltayar/carmbo-pages-sale':
-        specifier: ^1.0.13
-        version: 1.0.13(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-cardcom-integration@9.1.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-skool-integration@1.1.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@giltayar/carmel-tools-whatsapp-integration@2.6.2)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
+        specifier: ^1.0.14
+        version: 1.0.14(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-cardcom-integration@9.1.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-skool-integration@1.1.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@giltayar/carmel-tools-whatsapp-integration@2.6.2)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
       '@giltayar/carmbo-pages-student':
-        specifier: ^1.1.3
-        version: 1.1.3(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
+        specifier: ^1.1.4
+        version: 1.1.4(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
       '@giltayar/carmel-tools-academy-integration':
         specifier: ^6.0.0
         version: 6.0.0
@@ -242,11 +242,11 @@ importers:
         specifier: ^1.1.13
         version: 1.1.13
       fastify:
-        specifier: ^5.12.9
-        version: 5.12.9
+        specifier: ^5.12.10
+        version: 5.12.10
       fastify-type-provider-zod:
         specifier: ^7.0.0
-        version: 7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7)
+        version: 7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7)
       htmx.org:
         specifier: ^2.0.11
         version: 2.0.11
@@ -288,8 +288,8 @@ importers:
         specifier: ^1.66.0
         version: 1.66.0
       '@railway/cli':
-        specifier: ^5.89.0
-        version: 5.89.0
+        specifier: ^5.90.1
+        version: 5.90.1
       '@types/chance':
         specifier: ^1.1.8
         version: 1.1.8
@@ -598,8 +598,8 @@ packages:
   '@fastify/compress@9.4.2':
     resolution: {integrity: sha512-jPL7ibSB/DUAnGvO0yf7QjZsp4Z1hWus2+RirQC2qTYtzfJouUslaDzjUgFwRJbDOBEPfpgdDjOZ+uAjnk41qg==}
 
-  '@fastify/cookie@11.1.5':
-    resolution: {integrity: sha512-hs7e0otf7n/lJMpt63EFdQb5/u8kO6DeexEtLPVTybSdItC6SwJ1O0vtTyWvKNR70LZcHLlsUr/y3jFpqtyWRA==}
+  '@fastify/cookie@11.1.6':
+    resolution: {integrity: sha512-qrbeQYm1FFLKdyEz810EceVcm5SpAZIWKLFfJJlhYvsUZTlbPbBiSXSWyt5aF/tBo9yy63SojZ3dU/vJ14BSWw==}
 
   '@fastify/deepmerge@3.2.4':
     resolution: {integrity: sha512-kc8GQq5gX9RRhw0rov3DMrN8wS8yRlxJRdDzsYwwdBV/wazuVgc/1K7CKL90tlvu3RlHan6Y0R0aE3nJtBz2eQ==}
@@ -692,8 +692,8 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@giltayar/carmbo-commons@2.4.3':
-    resolution: {integrity: sha512-KtlbaQvJHSQoASsW8s5pXxmsZU/STxdoaYDMujMBAnH8s5+2ucdsGGJdrDEMRt0XOcZ029uOb8TnbsJLgMCqUg==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-commons/2.4.3/e067cc527b9a8aec6bed0fd4864fad8dc0571251}
+  '@giltayar/carmbo-commons@2.4.4':
+    resolution: {integrity: sha512-AtmhNgS6/esuh2n6njsZ8Y4bc/RQZR4tw3NsINR76hPu7vAKgDwBtQV/7Ssxuw5nI5EzwikT6djNZvsTBoZm7A==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-commons/2.4.4/3693207c470bda3138f30f1c24e32ba0ee2c5067}
     engines: {node: '>=26.9.0'}
     peerDependencies:
       '@fastify/request-context': ^7.0.0
@@ -701,8 +701,8 @@ packages:
       fastify: ^5.12.5
       i18next: ^26.4.2
 
-  '@giltayar/carmbo-pages-auth@1.0.6':
-    resolution: {integrity: sha512-Um3wuTisE474m41R9BlVw5uQKWpZwyfbeP0VpKnrX5PRqPaP4m2jOpxTA3vP5GlRJluWT8wz3MXV3gcToluhxA==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-auth/1.0.6/d89b93afaa4addbc772f4896e7e92fc8f7cecb8d}
+  '@giltayar/carmbo-pages-auth@1.0.7':
+    resolution: {integrity: sha512-CGU/sxZHQxREUbOizgPGk61vCd8hsr7KQB5g8xd3A6Y8URbhAc9YoQ++jMx30dx2fIDPj2hGEuqQXEBk+VnGUg==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-auth/1.0.7/401deb75f6e076699491df5f034b5b51f5d3e272}
     engines: {node: '>=26.9.0'}
     peerDependencies:
       '@fastify/cookie': ^11.1.2
@@ -710,8 +710,8 @@ packages:
       fastify: ^5.12.5
       i18next: ^26.4.2
 
-  '@giltayar/carmbo-pages-community@2.0.2':
-    resolution: {integrity: sha512-Vwk6VHr53omBPS6H3OhClNNXNrqUOpWpgEfhx3DQ7oNoMPfuJPpI9QCGwRdJ1f/euDcl8sNObYUjUVXPFvEd4g==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-community/2.0.2/d2929d1aa55026bdc4ae29ef4357a24cab4a1845}
+  '@giltayar/carmbo-pages-community@2.0.4':
+    resolution: {integrity: sha512-wAUswcPGT+0QE8VSMpNCJNZ5oZCuxZQdQSNIKvskIxGJ/sWAIqT9NXtTSDLpyWRqPxVtJv9tx2+gpXYih/e92g==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-community/2.0.4/75eb7e8f2512f4999e3c8abdf38835da8c116eda}
     engines: {node: '>=26.9.0'}
     peerDependencies:
       '@fastify/request-context': ^7.0.0
@@ -722,8 +722,8 @@ packages:
       postgres: ^3.4.7
       zod: ^4.6.5
 
-  '@giltayar/carmbo-pages-email@1.1.3':
-    resolution: {integrity: sha512-B8bs7dIGIq/Y3ttpVHzH+cuiXdkdvO6ZZPkqhIAxrSOTQGA6Gzln6B6VONJi5y0juyzdHLdPDCb7ZqTqpvqbEA==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-email/1.1.3/cc3934c483738401e55c54a514624d871c5af220}
+  '@giltayar/carmbo-pages-email@1.1.6':
+    resolution: {integrity: sha512-rn/mu9KspT3M6/DjN7pVfyYuRxDsJ3pAvL6Ts9ZrHkHG934JOwnTnEmI+joR+u1bjN2U+Kt5DjNAdPDac+q3SQ==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-email/1.1.6/c5a0fed6668365cdba9e3167bb5db0252440c331}
     engines: {node: '>=26.9.0'}
     peerDependencies:
       '@playwright/test': ^1.63.0
@@ -733,8 +733,8 @@ packages:
       postgres: ^3.4.7
       zod: ^4.6.5
 
-  '@giltayar/carmbo-pages-job@1.0.7':
-    resolution: {integrity: sha512-B25ei3gyxJmNxbIuoSzxZBve86woDMucanZkMOBXbvSm4z2lGf2nwH3Dwof8txYm55vHSMCaWQHiotFe0l637A==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-job/1.0.7/04357064fb168c7e5808613ea9b05bf7e3593596}
+  '@giltayar/carmbo-pages-job@1.0.8':
+    resolution: {integrity: sha512-sVMpEVUAkWNjVZggfzgtCJr02CxHfZ2g/QyR12RyxLxSWrBFf2QHYaEIJiVyK9JTOZCX3hUuCCs6uOpSji2IDQ==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-job/1.0.8/1b9bf2c6f2eff0b914fee531d11b32cc098cee90}
     engines: {node: '>=26.9.0'}
     peerDependencies:
       fastify: ^5.12.5
@@ -743,8 +743,8 @@ packages:
       postgres: ^3.4.7
       zod: ^4.6.5
 
-  '@giltayar/carmbo-pages-sale@1.0.13':
-    resolution: {integrity: sha512-EP1oMkEznORZegAmkjtPmwCv5h/3gjSuolCFKMsuk/YLXjDXH+RQv51H3lYwBwEJ+P9DPrv8ldi2Oik9O7t+Ug==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-sale/1.0.13/cab1f737bd0f54d722f694eaae49201c4af4ffd9}
+  '@giltayar/carmbo-pages-sale@1.0.14':
+    resolution: {integrity: sha512-lu7k/waQAQSrGZq4E7HloCxFOmnZ2vxZjHJgiZYwIEVTQhcS17oVDM9D4tTzQoiSXGUJSLP9MfI6W7NwTxV1CQ==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-sale/1.0.14/996ccee5db0004f14f75a7414210c477e198e096}
     engines: {node: '>=26.9.0'}
     peerDependencies:
       '@fastify/request-context': ^7.0.0
@@ -761,8 +761,8 @@ packages:
       postgres: ^3.4.7
       zod: ^4.6.5
 
-  '@giltayar/carmbo-pages-student@1.1.3':
-    resolution: {integrity: sha512-6AOMG0+vf9xgfyjjUIMBdN+JlP22ZKrvAE/viMoKUyi6ghJ8KosXBKlC5rHcb1sEoaOdei0OkY9EW0hTf0JXfA==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-student/1.1.3/d77051124ea5e36589468e22e88c6c918662abf8}
+  '@giltayar/carmbo-pages-student@1.1.4':
+    resolution: {integrity: sha512-xPdfNIwpl1E/QYFf5wLg/Smd656ybwt0C3hwVcUkuUwfTtqmmQ5c2BOo15ojB39A3yI2j5zLO6pNV/mnGwsS/Q==, tarball: https://npm.pkg.github.com/download/@giltayar/carmbo-pages-student/1.1.4/60d66747cd1e432f72759e71a30e7f68fe923e0d}
     engines: {node: '>=26.9.0'}
     peerDependencies:
       '@fastify/formbody': ^9.0.0
@@ -1173,8 +1173,8 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@radix-ui/react-dropdown-menu@2.2.4':
-    resolution: {integrity: sha512-xk5mIZsQS/pA6dDcI3DVLGpG0TsIll5+kEClUguESriYU3Gx01oLImX8kVTiERf0uPwZuEbFhkxlHyGs/LLlng==}
+  '@radix-ui/react-dropdown-menu@2.3.0':
+    resolution: {integrity: sha512-R9VvR3cR97TiUEKC5ejX5FWmxlTV7fTryUmEzWX7h6PypZL5logAua7vjL37KLBO1NDDuM+Lmkuzwd3X/Esiaw==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1213,8 +1213,8 @@ packages:
     peerDependencies:
       react: ^16.x || ^17.x || ^18.x || ^19.0.0 || ^19.0.0-rc
 
-  '@radix-ui/react-id@1.1.6':
-    resolution: {integrity: sha512-JUdaGKOeSt6TbL9rVYQbG4Dvfm84fmbUUS6caYo9D98TNXCNqc2bcpYjfp7NvVAE44cZVM4r/PiTV8cOqUOOOw==}
+  '@radix-ui/react-id@1.1.7':
+    resolution: {integrity: sha512-ICEg/x/GDpc8SP9eG2ToFr9Ah9FWP6hUUwdmFwV4Hal+ZThoC5jjfruWMt17T9RJXnRxDajoJKR+D+f/xplgkQ==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
@@ -1222,21 +1222,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/react-menu@2.2.4':
-    resolution: {integrity: sha512-WD57+zEjNDHkwkb4IKHGUppV+itHbLkgumAT6cUsDYXGSAYjKouUph/Qa9z4UigXuDN2cwJFOrFUyvkmsjwXSg==}
-    peerDependencies:
-      '@types/react': '*'
-      '@types/react-dom': '*'
-      react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
-      react-dom: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
-    peerDependenciesMeta:
-      '@types/react':
-        optional: true
-      '@types/react-dom':
-        optional: true
-
-  '@radix-ui/react-popover@1.3.4':
-    resolution: {integrity: sha512-CatPkTTKHcP594AIOZbnZlNItvsCJNpunlF5pJkywZ7LIpkX7cRbBMoaZHBMnHLTsjdGf4hzfKzq2TZBDwFGpA==}
+  '@radix-ui/react-menu@2.3.0':
+    resolution: {integrity: sha512-UX20FB2zqFjN64qgR0oE63iKVX+StCe4tIUBauyxY12bLDwm5kEZaQb7nd3zUyMKEX0h9+iGAYvpugMcFj+mjw==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1248,8 +1235,8 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@radix-ui/react-popper@1.4.3':
-    resolution: {integrity: sha512-cI8RKE4rWhxpix1T9Tc6lIHoSi4kGkFsLCtSsEXm4sXZQ1de7q9MfpYEXYeGaZh6X2qImQva8pvK+YLyHD3Bag==}
+  '@radix-ui/react-popover@1.4.0':
+    resolution: {integrity: sha512-rIhzqeJS9Vupii9uGE2eBrjXf0QHHlHABzmgSfrh55PXXX7poMGxiHBaSFUjJepX9+cZdLt5Y3ZSBiopQYd+Sw==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1261,8 +1248,8 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@radix-ui/react-portal@1.2.3':
-    resolution: {integrity: sha512-PB+XSGO/f6/Mcp4rNBLUVGwciOr7GsCyC3oM37Kdgd6dv1LmQLm4nk+HqkzaRCxF7oKMU0goyvVLF14TshnNcw==}
+  '@radix-ui/react-popper@1.5.0':
+    resolution: {integrity: sha512-g7isHJmSsBiN01oALl5zaimCHc8JzNEg3GYAa/n9XinNiIUziyYRHioyfJz8sQ2O75FEjNIy2SiiCeIGApm0/Q==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1274,8 +1261,21 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@radix-ui/react-presence@1.1.13':
-    resolution: {integrity: sha512-+a0yHItzfR+mFM/N1G1LYyEXajSVL2g7tRXkhsITErBOQlvy+ggor3bT7NEBywnXtPTI23ifPmrpvzavV2BAxg==}
+  '@radix-ui/react-portal@1.3.0':
+    resolution: {integrity: sha512-kxZK4ys/bExBSCoNJSLxlolgu6YS0HaOEBIy+maEeC2QsvBXqJvXgtUAnLrrmnt0nVaMFKsFcubhJ2bKQde9ww==}
+    peerDependencies:
+      '@types/react': '*'
+      '@types/react-dom': '*'
+      react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
+      react-dom: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      '@types/react-dom':
+        optional: true
+
+  '@radix-ui/react-presence@1.1.14':
+    resolution: {integrity: sha512-RSfGIBZn67cpflBkXA+C9c2v33oXKtCx7++/IVlg5Z9TfaPF0bXQmll48cozWer9609ZtGSi/sRyoLR+fOfISQ==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1300,8 +1300,8 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@radix-ui/react-roving-focus@1.2.4':
-    resolution: {integrity: sha512-cTpX2Jn+4yZGh6fzwkylUbufCDiGVYPbnyT/fF6EnK0+LAnJWgn+J1tzDSfi9jP9chqpmRmrpLVo1HbYiWV8Uw==}
+  '@radix-ui/react-roving-focus@1.2.5':
+    resolution: {integrity: sha512-WslVwOQxhs12Onj1/aWFkEJlShvkjsf3QsL29BaAUo+q0TzrVNqyGEmBqX4XqkqdorXXWpvZ78tnZ2BMp7YrIQ==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1335,8 +1335,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/react-toggle-group@1.2.4':
-    resolution: {integrity: sha512-XLQEfgwxPhoeLJjkK+FK8bsKNgJdfX86yJ89xInXmhsZ/wNletGWl98qVTi2CkGFXfhvlpWR3OXF1GgKI5lZqA==}
+  '@radix-ui/react-toggle-group@1.2.5':
+    resolution: {integrity: sha512-DpvcRKsaqlH2xxTm3Chj+kJztUy7W9h+9+ZpMzfs42P2GoK1Q1M0YXgbOtqD2Lk81YiB0B8gUPWEYNRwE2rdrQ==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1361,8 +1361,8 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@radix-ui/react-toolbar@1.2.4':
-    resolution: {integrity: sha512-8VZKeifs459oo5E3HCeb4R/Fb/EqIEXw9ZyKjnGX0DADDflI3Sjm2IvxeWt2b7kk3Bgkwqq3x9AlLszD0VzzYA==}
+  '@radix-ui/react-toolbar@1.2.5':
+    resolution: {integrity: sha512-VKK1yRbAXljLbV76FecC+fQ+dbk1UWfT4U5mdzW5nPsPrSzGfkmUI3GUkyvBHlRZTmP8KcgQUcA2GnuNvSHcIA==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1419,8 +1419,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/react-use-size@1.1.7':
-    resolution: {integrity: sha512-SVU8lpdEaNRFgItlPb+/jP5EJ9+bFGGlntsHEPipVa2eDWX2am1SFBBJz0gC6ICEApimGOwdgQAPNngPae9/KA==}
+  '@radix-ui/react-use-size@1.1.8':
+    resolution: {integrity: sha512-m2AI3hhM5egcAyoMFwkOGpgeUGzpdqbrNPo+dSIaY7sB2XL2UzVkkdGCiYMNmFduc1q2sotfZLxvz+b1QHLj0Q==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
@@ -1445,13 +1445,13 @@ packages:
       react-dom:
         optional: true
 
-  '@railway/cli@5.89.0':
-    resolution: {integrity: sha512-gVw0QB0Sf8jGls3/6vmW+og2qS/+WIw8mrM8DsboRCtH9x8pXvmP0hxvSS/NNZXue75x+0t6Wm3yadXJIJ9NEA==}
+  '@railway/cli@5.90.1':
+    resolution: {integrity: sha512-OK95fKwv6x9b5/dEQuncQSxluu+vS/3XLpa6E1Cq/6f97H8iV3g1IQqzBeGy7LYcBdqJKCpCWVOU5BnscDbkfg==}
     engines: {node: '>=16.0.0'}
     hasBin: true
 
-  '@react-email/editor@1.8.16':
-    resolution: {integrity: sha512-2MLOeHjqA1OLBcbQKv/w7kZXjKHTFaSEV8ksbUr4/kOALF6ler2TCsqA5biGBvCNqPTuoDheh+YWpDrh9jeUvw==}
+  '@react-email/editor@1.8.17':
+    resolution: {integrity: sha512-5mWXnfeyGHeWjM6/nzN4MkuVYTXFAz7pLg6M3YJodpBbbjMqVVGZSm8nEuzmVEMQ9C3yGbrogk9ppVkQEnvWOA==}
     engines: {node: '>=20.0.0'}
     peerDependencies:
       react: ^18.0 || ^19.0 || ^19.0.0-rc
@@ -2137,8 +2137,8 @@ packages:
   brace-expansion@1.1.22:
     resolution: {integrity: sha512-CKLDTuSsN0+r1ThM0WkzzBI7dnPI6xEGfa/JnVYIK9JNBA1N1NyPwXVHor//NKD/y3sDxp764sZdLhFK7pH8XQ==}
 
-  brace-expansion@5.1.4:
-    resolution: {integrity: sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==}
+  brace-expansion@5.1.5:
+    resolution: {integrity: sha512-+yXzsV+RwvCAGqV8W0WILg2cuoFtwpbbgup8JMlffopXf4sr/IJIewUK3tzaoO7oapMGKT4OEBFOh6bvxIy3rA==}
     engines: {node: 20 || >=22}
 
   buffer-equal-constant-time@1.0.1:
@@ -2478,8 +2478,8 @@ packages:
   fast-json-stable-stringify@2.1.0:
     resolution: {integrity: sha512-lhd/wF+Lk98HZoTCtlVraHtfh5XYijIjalXck7saUtuanSDyLMxnHhSXEDJqHxD7msR8D0uCmqlkwjCV8xvwHw==}
 
-  fast-json-stringify@7.4.1:
-    resolution: {integrity: sha512-rtNvSAeeU8YUIEc5u1cuPDgwi2ZmosivxoHW92mCfyDHM9JfYsS7o1GjgPp4Or1EKHOgd3Ev7Hdqg7LrRJMcKQ==}
+  fast-json-stringify@7.4.2:
+    resolution: {integrity: sha512-8ny81GoeOLzhwDjwZ2i8yvjpVvWRgKwYufeOU4oUV9vucQWIq5w3EXL/Ey13uTecitDmjowZvetJchlA0oelyw==}
 
   fast-levenshtein@2.0.6:
     resolution: {integrity: sha512-DCXu6Ifhqcks7TZKY3Hxp3y6qphY5SJZmrWMDrKcERSOXWQdMhU9Ig/PYrzyw/ul9jOIyh0N4M0tbC5hodg8dw==}
@@ -2514,8 +2514,8 @@ packages:
       openapi-types: ^12.1.3
       zod: '>=4.1.5'
 
-  fastify@5.12.9:
-    resolution: {integrity: sha512-xyRcl5HTE58OhsiIVJv6spliW8tS8dRkBTrty6C39fFzFE2yx3hh1GFlEajmBTMzI9GPaPRw5M2p6iKy4c9PZg==}
+  fastify@5.12.10:
+    resolution: {integrity: sha512-ieKIElsU4FcDj/7IQ9y3WivB9MKY7z5c7g3MkKysqb+kW2aG5cQ9SPTY8DD7sM8uqWq1/PidFT/6GczhUZaaMg==}
 
   fastq@1.20.5:
     resolution: {integrity: sha512-+dv5giXJKX0KDuv811PTv40wzmuwvan6gane0VJdtiThfHRFUzPIKp+Q9e1kT/oanUDCgj7ppIp8X2E2JWt8KQ==}
@@ -2552,8 +2552,8 @@ packages:
     resolution: {integrity: sha512-78/PXT1wlLLDgTzDs7sjq9hzz0vXD+zn+7wypEe4fXQxCmdmqfGsEPQxmiCSQI3ajFV91bVSsvNtrJRiW6nGng==}
     engines: {node: '>=10'}
 
-  firebase-admin@14.6.0:
-    resolution: {integrity: sha512-ebV0K7ElEqfFzFylxLKOmWSW+a6uf/pw2nFApMn0rBt3UepC2sQ+HK+WDkkHk78kW8p2gdTa8DtEWSNgHMGebQ==}
+  firebase-admin@14.7.0:
+    resolution: {integrity: sha512-DRBwkLPCNl+mTzRH+GDnifFbFCC55qK/zI3du+ysjRjxahGPFTokHUcsCk47yxwBct4H85WdF9DaNQMqYn75LQ==}
     engines: {node: '>=22'}
 
   flat-cache@6.1.23:
@@ -2936,8 +2936,8 @@ packages:
   lru-memoizer@3.0.0:
     resolution: {integrity: sha512-m83w/cYXLdUIboKSPxzPAGfYnk+vqeDYXuoSrQRw1q+yVEd8IXhvMufN8Q5TIPe7e2jyX4SRNrDJI2Skw1yznQ==}
 
-  magic-string@1.5.0:
-    resolution: {integrity: sha512-BwC5l3uC6a3G0/UsDKnicfm5ZMaXbvHxwxqMuAlJ4mhdEMgkYA/+1MhKTXEbhFYfbXfiaBUHHnf0Ye0r7mTXaw==}
+  magic-string@1.5.1:
+    resolution: {integrity: sha512-moag5MKy0yEu7j9XCuhob2sKCCnflNEAS3hIDi1Pra8zmU+V+A2rLXYzIvibdYWyAXW6ZPhYBMcgGsweR+uEWA==}
 
   marked@15.0.12:
     resolution: {integrity: sha512-8dD6FusOQSrpv9Z1rdNMdlSgQOIP880DHqnohobOmYLElGEqAL/JvxvuxZO16r4HtjTlfPRDC1hbvxC9dPN2nA==}
@@ -3270,8 +3270,8 @@ packages:
     peerDependencies:
       react: ^19.3.1
 
-  react-email@6.11.20:
-    resolution: {integrity: sha512-gt9yTBAl8eiygodJc0l3yjiSr9fNQq+fISwX5rLcJH5CwDUoVC9kN8Ow3aTt25fUZEgmEmaA+qBikoW4FhY++Q==}
+  react-email@6.11.21:
+    resolution: {integrity: sha512-QtBVpSK8HG/vj5oOYpufHGHvO5MEFaarYKxzPWVnaATm/5EzhooeWknWkeW7neyDCdPINilfnNY2VEje+CJO7A==}
     engines: {node: '>=20.19.0'}
     hasBin: true
     peerDependencies:
@@ -3331,8 +3331,8 @@ packages:
     resolution: {integrity: sha512-Xf0nWe6RseziFMu+Ap9biiUbmplq6S9/p+7w7YXP/JBHhrUDDUhwa+vANyubuqfZWTveU//DYVGsDG7RKL/vEw==}
     engines: {node: '>=0.10.0'}
 
-  resend@6.45.0:
-    resolution: {integrity: sha512-OI7clrKrD868/X3AySH/VTN03H01u+5WzXpKsZ0doTsSMxGfvturMqUMS/JQvaUleIten5yupwLdnw2U7HMbGw==}
+  resend@6.47.0:
+    resolution: {integrity: sha512-/q7htWn8LinnhiMea2J08OUGBGEl/POCiwJ6V6qVu4Wqu1QQcEImcgWTiBCArHb/B1ek217fK1PsEht2PIAMGA==}
     engines: {node: '>=20'}
     peerDependencies:
       '@react-email/render': '*'
@@ -3730,8 +3730,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.23.2:
-    resolution: {integrity: sha512-k8Zc7HsqpROHbKpQHKLrwhmxCjtQjinQaM0+9KTmMvwl+kKvLKS3DZWvJYcBVcc1bRX0lo9T0zgVwmmclQ9V7g==}
+  ws@8.23.3:
+    resolution: {integrity: sha512-ezVYJPCegmCKBHT601xMRCmEkPIfkpOPwDjbAtrqG2JTYl5BlJgC5EUDoHRCq81oSMoqA0Tr0S4pns1xtL+PSg==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3762,8 +3762,8 @@ packages:
     resolution: {integrity: sha512-tVpsJW7DdjecAiFpbIB1e3qxIQsE6NoPc5/eTdrbbIC4h0LVsWhnoa3g+m2HclBIujHzsxZ4VJVA+GUuc2/LBw==}
     engines: {node: '>=12'}
 
-  yargs-parser@22.0.0:
-    resolution: {integrity: sha512-rwu/ClNdSMpkSrUb+d6BRsSkLUq1fmfsY6TOpYzTwvwkg1/NRG85KBy3kq++A8LKQwX6lsu+aWad+2khvuXrqw==}
+  yargs-parser@22.0.1:
+    resolution: {integrity: sha512-gkUDz4TQOR0uDZku22nSnyeaCEpfoKlTKLGH1T5dpNU25rDX185GjC0y2xupfLAX0V+cxwjAoqREmh9XWqv5vQ==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=23}
 
   yargs@17.7.3:
@@ -4000,7 +4000,7 @@ snapshots:
       fastify-plugin: 6.0.1
       mime-db: 1.54.0
 
-  '@fastify/cookie@11.1.5':
+  '@fastify/cookie@11.1.6':
     dependencies:
       cookie: 2.0.2
       fastify-plugin: 6.0.1
@@ -4011,7 +4011,7 @@ snapshots:
 
   '@fastify/fast-json-stringify-compiler@5.2.0':
     dependencies:
-      fast-json-stringify: 7.4.1
+      fast-json-stringify: 7.4.2
 
   '@fastify/formbody@9.0.2':
     dependencies:
@@ -4133,7 +4133,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@giltayar/carmbo-commons@2.4.3(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))':
+  '@giltayar/carmbo-commons@2.4.4(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))':
     dependencies:
       '@fastify/request-context': 7.0.6
       '@fastify/static': 11.0.0
@@ -4142,7 +4142,7 @@ snapshots:
       '@giltayar/carmel-tools-whatsapp-integration': 2.6.2
       '@giltayar/functional-commons': 2.2.1
       '@playwright/test': 1.66.0
-      fastify: 5.12.9
+      fastify: 5.12.10
       htm: 3.1.1
       i18next: 27.2.13(@typescript/typescript6@6.0.2)
       i18next-fs-backend: 2.7.4
@@ -4151,14 +4151,14 @@ snapshots:
       vhtml: 2.2.0
       zod: 4.6.7
 
-  '@giltayar/carmbo-pages-auth@1.0.6(@fastify/cookie@11.1.5)(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(supports-color@11.0.0)':
+  '@giltayar/carmbo-pages-auth@1.0.7(@fastify/cookie@11.1.6)(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(supports-color@11.0.0)':
     dependencies:
-      '@fastify/cookie': 11.1.5
+      '@fastify/cookie': 11.1.6
       '@fastify/formbody': 9.0.2
-      '@giltayar/carmbo-commons': 2.4.3(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))
+      '@giltayar/carmbo-commons': 2.4.4(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))
       '@giltayar/functional-commons': 2.2.1
-      fastify: 5.12.9
-      firebase-admin: 14.6.0(supports-color@11.0.0)
+      fastify: 5.12.10
+      firebase-admin: 14.7.0(supports-color@11.0.0)
       i18next: 27.2.13(@typescript/typescript6@6.0.2)
       lru-cache: 11.6.0
     transitivePeerDependencies:
@@ -4168,16 +4168,16 @@ snapshots:
       - '@playwright/test'
       - supports-color
 
-  '@giltayar/carmbo-pages-community@2.0.2(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(happy-dom@21.0.4)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)':
+  '@giltayar/carmbo-pages-community@2.0.4(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(happy-dom@21.0.4)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)':
     dependencies:
       '@fastify/request-context': 7.0.6
-      '@giltayar/carmbo-commons': 2.4.3(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))
-      '@giltayar/carmbo-pages-email': 1.1.3(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(happy-dom@21.0.4)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)
-      '@giltayar/carmbo-pages-job': 1.0.7(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
-      '@giltayar/carmbo-pages-student': 1.1.3(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
+      '@giltayar/carmbo-commons': 2.4.4(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))
+      '@giltayar/carmbo-pages-email': 1.1.6(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(happy-dom@21.0.4)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)
+      '@giltayar/carmbo-pages-job': 1.0.8(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
+      '@giltayar/carmbo-pages-student': 1.1.4(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
       '@playwright/test': 1.66.0
-      fastify: 5.12.9
-      fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7)
+      fastify: 5.12.10
+      fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7)
       i18next: 27.2.13(@typescript/typescript6@6.0.2)
       postgres: 3.4.7
       zod: 4.6.7
@@ -4197,27 +4197,27 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@giltayar/carmbo-pages-email@1.1.3(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(happy-dom@21.0.4)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)':
+  '@giltayar/carmbo-pages-email@1.1.6(@fastify/request-context@7.0.6)(@floating-ui/dom@1.8.0)(@playwright/test@1.66.0)(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(happy-dom@21.0.4)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(supports-color@11.0.0)(zod@4.6.7)':
     dependencies:
-      '@giltayar/carmbo-commons': 2.4.3(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))
-      '@giltayar/carmbo-pages-job': 1.0.7(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
+      '@giltayar/carmbo-commons': 2.4.4(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))
+      '@giltayar/carmbo-pages-job': 1.0.8(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
       '@playwright/test': 1.66.0
-      '@radix-ui/react-dropdown-menu': 2.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-dropdown-menu': 2.3.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-icons': 1.3.2(react@19.3.1)
-      '@radix-ui/react-popover': 1.3.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-toolbar': 1.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@react-email/editor': 1.8.16(@floating-ui/dom@1.8.0)(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(happy-dom@21.0.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+      '@radix-ui/react-popover': 1.4.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-toolbar': 1.2.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@react-email/editor': 1.8.17(@floating-ui/dom@1.8.0)(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(happy-dom@21.0.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
       '@tiptap/core': 3.35.2(@tiptap/pm@3.35.2)
       '@tiptap/react': 3.35.2(@floating-ui/dom@1.8.0)(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      fastify: 5.12.9
-      fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7)
+      fastify: 5.12.10
+      fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7)
       handlebars: 4.7.10
       htm: 3.1.1
       i18next: 27.2.13(@typescript/typescript6@6.0.2)
       postgres: 3.4.7
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      resend: 6.45.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+      resend: 6.47.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       standardwebhooks: 1.4.2
       zod: 4.6.7
     transitivePeerDependencies:
@@ -4233,13 +4233,13 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@giltayar/carmbo-pages-job@1.0.7(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)':
+  '@giltayar/carmbo-pages-job@1.0.8(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)':
     dependencies:
-      '@giltayar/carmbo-commons': 2.4.3(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))
+      '@giltayar/carmbo-commons': 2.4.4(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))
       '@giltayar/promise-commons': 2.0.0
       async-mutex: 0.5.0
-      fastify: 5.12.9
-      fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7)
+      fastify: 5.12.10
+      fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7)
       i18next: 27.2.13(@typescript/typescript6@6.0.2)
       postgres: 3.4.7
       zod: 4.6.7
@@ -4247,13 +4247,13 @@ snapshots:
       - '@fastify/request-context'
       - '@playwright/test'
 
-  '@giltayar/carmbo-pages-sale@1.0.13(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-cardcom-integration@9.1.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-skool-integration@1.1.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@giltayar/carmel-tools-whatsapp-integration@2.6.2)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)':
+  '@giltayar/carmbo-pages-sale@1.0.14(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-cardcom-integration@9.1.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-skool-integration@1.1.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@giltayar/carmel-tools-whatsapp-integration@2.6.2)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)':
     dependencies:
       '@fastify/request-context': 7.0.6
       '@fastify/static': 10.1.12
-      '@giltayar/carmbo-commons': 2.4.3(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))
-      '@giltayar/carmbo-pages-job': 1.0.7(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
-      '@giltayar/carmbo-pages-student': 1.1.3(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
+      '@giltayar/carmbo-commons': 2.4.4(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))
+      '@giltayar/carmbo-pages-job': 1.0.8(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
+      '@giltayar/carmbo-pages-student': 1.1.4(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)
       '@giltayar/carmel-tools-academy-integration': 6.0.0
       '@giltayar/carmel-tools-cardcom-integration': 9.1.0
       '@giltayar/carmel-tools-ravmesser-integration': 1.0.0
@@ -4264,8 +4264,8 @@ snapshots:
       '@giltayar/url-commons': 2.2.0
       '@js-temporal/polyfill': 0.5.1
       '@playwright/test': 1.66.0
-      fastify: 5.12.9
-      fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7)
+      fastify: 5.12.10
+      fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7)
       i18next: 27.2.13(@typescript/typescript6@6.0.2)
       p-retry: 8.0.1
       postgres: 3.4.7
@@ -4273,18 +4273,18 @@ snapshots:
     transitivePeerDependencies:
       - '@fastify/formbody'
 
-  '@giltayar/carmbo-pages-student@1.1.3(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)':
+  '@giltayar/carmbo-pages-student@1.1.4(@fastify/formbody@9.0.2)(@fastify/request-context@7.0.6)(@giltayar/carmel-tools-academy-integration@6.0.0)(@giltayar/carmel-tools-ravmesser-integration@1.0.0)(@giltayar/carmel-tools-smoove-integration@5.3.2)(@playwright/test@1.66.0)(fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7))(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))(postgres@3.4.7)(zod@4.6.7)':
     dependencies:
       '@fastify/formbody': 9.0.2
       '@fastify/request-context': 7.0.6
-      '@giltayar/carmbo-commons': 2.4.3(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.9)(i18next@27.2.13(@typescript/typescript6@6.0.2))
+      '@giltayar/carmbo-commons': 2.4.4(@fastify/request-context@7.0.6)(@playwright/test@1.66.0)(fastify@5.12.10)(i18next@27.2.13(@typescript/typescript6@6.0.2))
       '@giltayar/carmel-tools-academy-integration': 6.0.0
       '@giltayar/carmel-tools-ravmesser-integration': 1.0.0
       '@giltayar/carmel-tools-smoove-integration': 5.3.2
       '@giltayar/functional-commons': 2.2.1
       '@playwright/test': 1.66.0
-      fastify: 5.12.9
-      fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7)
+      fastify: 5.12.10
+      fastify-type-provider-zod: 7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7)
       i18next: 27.2.13(@typescript/typescript6@6.0.2)
       p-map-series: 3.0.0
       postgres: 3.4.7
@@ -4637,12 +4637,12 @@ snapshots:
       '@types/react': 19.3.4
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
 
-  '@radix-ui/react-dropdown-menu@2.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-dropdown-menu@2.3.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-compose-refs': 1.1.7(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-context': 1.3.2(@types/react@19.3.4)(react@19.3.1)
-      '@radix-ui/react-id': 1.1.6(@types/react@19.3.4)(react@19.3.1)
-      '@radix-ui/react-menu': 2.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-id': 1.1.7(@types/react@19.3.4)(react@19.3.1)
+      '@radix-ui/react-menu': 2.3.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-primitive': 2.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-use-controllable-state': 1.3.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/utils': 0.0.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4673,14 +4673,14 @@ snapshots:
     dependencies:
       react: 19.3.1
 
-  '@radix-ui/react-id@1.1.6(@types/react@19.3.4)(react@19.3.1)':
+  '@radix-ui/react-id@1.1.7(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@19.3.4)(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@radix-ui/react-menu@2.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-menu@2.3.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-collection': 1.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-compose-refs': 1.1.7(@types/react@19.3.4)(react@19.3.1)
@@ -4689,12 +4689,12 @@ snapshots:
       '@radix-ui/react-dismissable-layer': 1.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-focus-guards': 1.2.2(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-focus-scope': 1.3.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-id': 1.1.6(@types/react@19.3.4)(react@19.3.1)
-      '@radix-ui/react-popper': 1.4.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-portal': 1.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-presence': 1.1.13(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-id': 1.1.7(@types/react@19.3.4)(react@19.3.1)
+      '@radix-ui/react-popper': 1.5.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-portal': 1.3.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-presence': 1.1.14(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-primitive': 2.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-roving-focus': 1.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-roving-focus': 1.2.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-slot': 1.5.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-use-callback-ref': 1.1.7(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/utils': 0.0.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4705,17 +4705,17 @@ snapshots:
       '@types/react': 19.3.4
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
 
-  '@radix-ui/react-popover@1.3.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-popover@1.4.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-compose-refs': 1.1.7(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-context': 1.3.2(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-dismissable-layer': 1.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-focus-guards': 1.2.2(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-focus-scope': 1.3.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-id': 1.1.6(@types/react@19.3.4)(react@19.3.1)
-      '@radix-ui/react-popper': 1.4.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-portal': 1.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-presence': 1.1.13(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-id': 1.1.7(@types/react@19.3.4)(react@19.3.1)
+      '@radix-ui/react-popper': 1.5.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-portal': 1.3.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-presence': 1.1.14(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-primitive': 2.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-slot': 1.5.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-use-controllable-state': 1.3.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4728,7 +4728,7 @@ snapshots:
       '@types/react': 19.3.4
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
 
-  '@radix-ui/react-popper@1.4.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-popper@1.5.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@floating-ui/react-dom': 2.1.9(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-arrow': 1.1.20(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4737,7 +4737,7 @@ snapshots:
       '@radix-ui/react-primitive': 2.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-use-callback-ref': 1.1.7(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@19.3.4)(react@19.3.1)
-      '@radix-ui/react-use-size': 1.1.7(@types/react@19.3.4)(react@19.3.1)
+      '@radix-ui/react-use-size': 1.1.8(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/utils': 0.0.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -4745,7 +4745,7 @@ snapshots:
       '@types/react': 19.3.4
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
 
-  '@radix-ui/react-portal@1.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-portal@1.3.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-primitive': 2.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@19.3.4)(react@19.3.1)
@@ -4755,7 +4755,7 @@ snapshots:
       '@types/react': 19.3.4
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
 
-  '@radix-ui/react-presence@1.1.13(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-presence@1.1.14(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@19.3.4)(react@19.3.1)
       react: 19.3.1
@@ -4773,13 +4773,13 @@ snapshots:
       '@types/react': 19.3.4
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
 
-  '@radix-ui/react-roving-focus@1.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-roving-focus@1.2.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-collection': 1.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-compose-refs': 1.1.7(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-context': 1.3.2(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-direction': 1.2.2(@types/react@19.3.4)(react@19.3.1)
-      '@radix-ui/react-id': 1.1.6(@types/react@19.3.4)(react@19.3.1)
+      '@radix-ui/react-id': 1.1.7(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-primitive': 2.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-use-callback-ref': 1.1.7(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-use-controllable-state': 1.3.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -4812,12 +4812,12 @@ snapshots:
       - '@types/react-dom'
       - react-dom
 
-  '@radix-ui/react-toggle-group@1.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-toggle-group@1.2.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-context': 1.3.2(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-direction': 1.2.2(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-primitive': 2.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-roving-focus': 1.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-roving-focus': 1.2.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-toggle': 1.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-use-controllable-state': 1.3.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
@@ -4837,14 +4837,14 @@ snapshots:
       '@types/react': 19.3.4
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
 
-  '@radix-ui/react-toolbar@1.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-toolbar@1.2.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-context': 1.3.2(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-direction': 1.2.2(@types/react@19.3.4)(react@19.3.1)
       '@radix-ui/react-primitive': 2.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-roving-focus': 1.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-roving-focus': 1.2.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-separator': 1.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-toggle-group': 1.2.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-toggle-group': 1.2.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/utils': 0.0.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -4890,7 +4890,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@radix-ui/react-use-size@1.1.7(@types/react@19.3.4)(react@19.3.1)':
+  '@radix-ui/react-use-size@1.1.8(@types/react@19.3.4)(react@19.3.1)':
     dependencies:
       '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@19.3.4)(react@19.3.1)
       react: 19.3.1
@@ -4904,15 +4904,15 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@railway/cli@5.89.0':
+  '@railway/cli@5.90.1':
     dependencies:
       node-fetch: 3.3.2
       tar: 6.2.1
 
-  '@react-email/editor@1.8.16(@floating-ui/dom@1.8.0)(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(happy-dom@21.0.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
+  '@react-email/editor@1.8.17(@floating-ui/dom@1.8.0)(@tiptap/extension-list@3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2))(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(happy-dom@21.0.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)':
     dependencies:
       '@floating-ui/react-dom': 2.1.9(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-popover': 1.3.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-popover': 1.4.0(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-slot': 1.5.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tiptap/core': 3.35.2(@tiptap/pm@3.35.2)
       '@tiptap/extension-blockquote': 3.35.2(@tiptap/core@3.35.2(@tiptap/pm@3.35.2))(@tiptap/pm@3.35.2)
@@ -4943,7 +4943,7 @@ snapshots:
       prismjs: 1.30.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      react-email: 6.11.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
+      react-email: 6.11.21(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0)
     transitivePeerDependencies:
       - '@floating-ui/dom'
       - '@tiptap/extension-list'
@@ -4975,7 +4975,7 @@ snapshots:
     dependencies:
       '@sentry/core': 11.27.0
       glob: 14.0.9
-      magic-string: 1.5.0
+      magic-string: 1.5.1
       oxc-parser: 0.152.0
       sentry: 0.50.0
 
@@ -5590,7 +5590,7 @@ snapshots:
       balanced-match: 1.0.2
       concat-map: 0.0.1
 
-  brace-expansion@5.1.4:
+  brace-expansion@5.1.5:
     dependencies:
       balanced-match: 4.0.4
 
@@ -5786,7 +5786,7 @@ snapshots:
       cors: 2.8.6
       debug: 4.4.3(supports-color@11.0.0)
       engine.io-parser: 5.2.3
-      ws: 8.23.2
+      ws: 8.23.3
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -5993,7 +5993,7 @@ snapshots:
 
   fast-json-stable-stringify@2.1.0: {}
 
-  fast-json-stringify@7.4.1:
+  fast-json-stringify@7.4.2:
     dependencies:
       '@fastify/merge-json-schemas': 0.2.2
       ajv: 8.20.0
@@ -6032,15 +6032,15 @@ snapshots:
 
   fastify-plugin@6.0.1: {}
 
-  fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.9)(openapi-types@12.1.3)(zod@4.6.7):
+  fastify-type-provider-zod@7.0.0(@fastify/swagger@9.10.0(supports-color@11.0.0))(fastify@5.12.10)(openapi-types@12.1.3)(zod@4.6.7):
     dependencies:
       '@fastify/error': 4.3.0
       '@fastify/swagger': 9.10.0(supports-color@11.0.0)
-      fastify: 5.12.9
+      fastify: 5.12.10
       openapi-types: 12.1.3
       zod: 4.6.7
 
-  fastify@5.12.9:
+  fastify@5.12.10:
     dependencies:
       '@fastify/ajv-compiler': 4.0.9
       '@fastify/error': 4.3.0
@@ -6048,7 +6048,7 @@ snapshots:
       '@fastify/proxy-addr': 5.1.3
       abstract-logging: 2.0.1
       avvio: 9.3.1
-      fast-json-stringify: 7.4.1
+      fast-json-stringify: 7.4.2
       find-my-way: 9.10.2
       light-my-request: 6.8.4
       pino: 10.4.0
@@ -6094,7 +6094,7 @@ snapshots:
       locate-path: 6.0.0
       path-exists: 4.0.0
 
-  firebase-admin@14.6.0(supports-color@11.0.0):
+  firebase-admin@14.7.0(supports-color@11.0.0):
     dependencies:
       '@fastify/busboy': 3.2.7
       '@firebase/database-compat': 2.1.10
@@ -6259,7 +6259,7 @@ snapshots:
       buffer-image-size: 0.6.4
       entities: 7.0.1
       whatwg-mimetype: 3.0.0
-      ws: 8.23.2
+      ws: 8.23.3
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -6528,7 +6528,7 @@ snapshots:
       lodash.clonedeep: 4.5.0
       lru-cache: 11.6.0
 
-  magic-string@1.5.0:
+  magic-string@1.5.1:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
@@ -6559,7 +6559,7 @@ snapshots:
   minimatch@11.0.13:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.1.4
+      brace-expansion: 5.1.5
 
   minimatch@3.1.5:
     dependencies:
@@ -6880,7 +6880,7 @@ snapshots:
       react: 19.3.1
       scheduler: 0.28.0
 
-  react-email@6.11.20(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0):
+  react-email@6.11.21(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@11.0.0):
     dependencies:
       '@babel/parser': 7.29.2
       '@babel/traverse': 7.29.0(supports-color@11.0.0)
@@ -6953,7 +6953,7 @@ snapshots:
 
   require-from-string@2.0.2: {}
 
-  resend@6.45.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
+  resend@6.47.0(@react-email/render@2.3.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)):
     dependencies:
       postal-mime: 2.7.6
       standardwebhooks: 1.1.1
@@ -7051,7 +7051,7 @@ snapshots:
   socket.io-adapter@2.5.9(supports-color@11.0.0):
     dependencies:
       debug: 4.4.3(supports-color@11.0.0)
-      ws: 8.23.2
+      ws: 8.23.3
     transitivePeerDependencies:
       - bufferutil
       - supports-color
@@ -7348,7 +7348,7 @@ snapshots:
   wrappy@1.0.2:
     optional: true
 
-  ws@8.23.2: {}
+  ws@8.23.3: {}
 
   xml-naming@0.3.1:
     optional: true
@@ -7362,7 +7362,7 @@ snapshots:
   yargs-parser@21.1.1:
     optional: true
 
-  yargs-parser@22.0.0: {}
+  yargs-parser@22.0.1: {}
 
   yargs@17.7.3:
     dependencies:
@@ -7382,7 +7382,7 @@ snapshots:
       get-caller-file: 2.0.5
       string-width: 8.3.0
       y18n: 5.0.8
-      yargs-parser: 22.0.0
+      yargs-parser: 22.0.1
 
   yargs@18.2.1:
     dependencies:
@@ -7391,7 +7391,7 @@ snapshots:
       get-caller-file: 2.0.5
       string-width: 8.3.0
       y18n: 5.0.8
-      yargs-parser: 22.0.0
+      yargs-parser: 22.0.1
 
   yocto-queue@0.1.0: {}
 

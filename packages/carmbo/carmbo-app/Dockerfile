@@ -1,4 +1,4 @@
-FROM node:26.9-slim
+FROM node:26.15.1-slim
 
 # Update system packages to patch vulnerabilities
 RUN apt update -y && apt upgrade -y
